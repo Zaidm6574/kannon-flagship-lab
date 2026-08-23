@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "contractId": "kannon-flagship-public-contract-v1",
+  "target": "static-service-v1",
+  "synthetic": true,
+  "basePath": "./",
+  "authority": "deterministic-data-only",
+  "rendererId": "kannon-flagship-public-runtime-v1",
+  "grammar": {
+    "chapterPatterns": ["folio", "split", "index", "panorama"],
+    "continuityStates": ["A", "B", "C"],
+    "totalSceneMin": 6,
+    "totalSceneMax": 8
+  },
+  "motion": {
+    "enabled": true,
+    "reduced": "settled",
+    "finite": true,
+    "ambientLoop": false,
+    "contentMutation": false,
+    "allowedProperties": ["transform", "opacity"],
+    "runtimeBytesMax": 16384
+  },
+  "constraints": {
+    "noExternalAssets": true,
+    "noExternalNetwork": true,
+    "noJsCore": true,
+    "rejectOnly": true,
+    "humanTaste": "pending",
+    "bodyTextContrastMin": 4.5,
+    "interactiveTargetCssPxMin": 44
+  },
+  "provenance": {
+    "sourceCommit": "bd471436694792102fa86b038bcfa8392248614b",
+    "sourceModules": [
+      {
+        "id": "flagship-prototype-renderer",
+        "sha256": "83db7e36040eb82bc077f375c3d2039a14d309e9099c98323ad770e6d8c85aae"
+      },
+      {
+        "id": "flagship-full-site-renderer",
+        "sha256": "36629db3a0a22282ddcece5fc8546f961b2080385cdbaa0188e9f23e7700430a"
+      },
+      {
+        "id": "flagship-motion-runtime",
+        "sha256": "293d9ad510e8f3fb0c536c9048c0bc8e7955613ea718925de384944e071a4aed"
+      },
+      {
+        "id": "flagship-full-quality-gate",
+        "sha256": "5e2ca30a14f8071a89bf7eecdfb53bd892c086cd7f17d89633970aa983cf695f"
+      }
+    ],
+    "sourceReceiptSha256": "3b113b704470edc00061ffa292562e5c9378987ee15f7d3bda4fa609d93d59a2"
+  }
+}

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kannon is a bounded public design runtime: brief, retrieve, constrain, render, verify.">
+  <meta name="theme-color" content="#18140f">
+  <title>Kannon — design direction with a chain of custody</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the product</a>
+
+  <header class="masthead" aria-label="Primary navigation">
+    <a class="wordmark" href="./" aria-label="Kannon home">
+      <span class="wordmark-mark" aria-hidden="true">K</span>
+      <span>Kannon</span>
+    </a>
+    <nav class="nav" aria-label="Showcase sections">
+      <a href="#pipeline">How it works</a>
+      <a href="#examples">Examples</a>
+      <a href="#evidence">Evidence</a>
+    </nav>
+    <a class="nav-action" href="#examples">Open the builds</a>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow"><span>Public runtime</span><span>Synthetic proof lane</span></p>
+        <h1 id="hero-title">Design direction,<br>with a chain of custody.</h1>
+        <p class="lede">Kannon turns a structured brief into a deterministic static site. It retrieves authored design directions, applies explicit constraints, renders through a bounded runtime, and verifies every emitted file.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#pipeline">Follow the pipeline</a>
+          <a class="text-link" href="../docs/examples/morrow-pine-air/">Open a rendered example <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hero-boundary">No private corpus. No client data. No claim of adoption or human taste approval.</p>
+      </div>
+
+      <figure class="press" data-reveal aria-labelledby="press-caption">
+        <img src="./assets/constraint-press.svg" alt="An editorial diagram of five inputs passing through a physical constraint press">
+        <figcaption id="press-caption">
+          <span>Constraint press · public study 01</span>
+          <span>Authored inputs in. Digest-bound files out.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="pipeline section-shell" id="pipeline" aria-labelledby="pipeline-title">
+      <div class="section-intro" data-reveal>
+        <p class="eyebrow">The operating sequence</p>
+        <h2 id="pipeline-title">Five stages. One inspectable boundary.</h2>
+        <p>Retrieval can suggest an authored direction. It cannot change eligibility, write the page, approve taste, or authorize release.</p>
+      </div>
+
+      <ol class="pipeline-list" aria-label="Kannon pipeline">
+        <li data-reveal>
+          <span class="step-number">01</span>
+          <h3>Brief</h3>
+          <p>Declare the subject, task path, palette, content, and authority in structured data.</p>
+          <code>brief.json</code>
+        </li>
+        <li data-reveal>
+          <span class="step-number">02</span>
+          <h3>Retrieve</h3>
+          <p>Rank authored design directions with lexical or recorded semantic vectors.</p>
+          <code>search(brief)</code>
+        </li>
+        <li data-reveal>
+          <span class="step-number">03</span>
+          <h3>Constrain</h3>
+          <p>Filter status, surface, motion, contrast, and authority before ranking can act.</p>
+          <code>eligible → ranked</code>
+        </li>
+        <li data-reveal>
+          <span class="step-number">04</span>
+          <h3>Render</h3>
+          <p>Produce a static bundle from the same validated inputs through one public interface.</p>
+          <code>renderFlagship()</code>
+        </li>
+        <li data-reveal>
+          <span class="step-number">05</span>
+          <h3>Verify</h3>
+          <p>Reject byte drift, unsafe paths, broken core tasks, and a missing reduced-motion floor.</p>
+          <code>manifest.sha256</code>
+        </li>
+      </ol>
+    </section>
+
+    <section class="retrieval section-shell" aria-labelledby="retrieval-title">
+      <div class="retrieval-copy" data-reveal>
+        <p class="eyebrow">Semantic, without magical thinking</p>
+        <h2 id="retrieval-title">Retrieval is not generation.</h2>
+        <p>Kannon’s recorded embeddings reorder a finite set of synthetic, authored directions. A deterministic gate decides what is eligible first. The semantic lane cannot invent a document, change its status, or promote its authority.</p>
+        <div class="rule-statement" role="note">
+          <span>Hard invariant</span>
+          <strong>Ranking may only permute the eligible set.</strong>
+        </div>
+      </div>
+
+      <figure class="retrieval-proof" data-reveal>
+        <figcaption>
+          <span>Query</span>
+          <strong>“quiet editorial launch page with no ambient motion”</strong>
+        </figcaption>
+        <div class="filter-rail" aria-label="Eligibility filters">
+          <span>marketing-site</span>
+          <span>active</span>
+          <span>still</span>
+          <span>wcag-aa+</span>
+        </div>
+        <ol aria-label="Example retrieved directions">
+          <li><span>01</span><strong>Settled marketing hero</strong><small>normative · exact citation attached</small></li>
+          <li><span>02</span><strong>Warm neutral palette ladder</strong><small>normative · exact citation attached</small></li>
+          <li><span>03</span><strong>Reduced-motion fallback</strong><small>normative · exact citation attached</small></li>
+        </ol>
+        <p>Illustrative query display. The measured benchmark below comes from the checked-in retrieval evidence.</p>
+      </figure>
+    </section>
+
+    <section class="examples section-shell" id="examples" aria-labelledby="examples-title">
+      <div class="section-intro" data-reveal>
+        <p class="eyebrow">One runtime, two subjects</p>
+        <h2 id="examples-title">The product is the system—not the HVAC page.</h2>
+        <p>These fictional builds use different industries, copy, palettes, and scene counts while sharing the same public renderer and verification boundary.</p>
+      </div>
+
+      <div class="example-grid">
+        <article class="example-card" data-reveal>
+          <div class="example-meta">
+            <div>
+              <p class="eyebrow">Synthetic home service</p>
+              <h3>Morrow &amp; Pine Air</h3>
+            </div>
+            <a class="text-link" href="../docs/examples/morrow-pine-air/">Open full build <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="preview-frame">
+            <iframe src="../docs/examples/morrow-pine-air/" title="Preview of the fictional Morrow and Pine Air example" loading="lazy"></iframe>
+          </div>
+        </article>
+
+        <article class="example-card" data-reveal>
+          <div class="example-meta">
+            <div>
+              <p class="eyebrow">Synthetic letterpress studio</p>
+              <h3>Harbor Line Press</h3>
+            </div>
+            <a class="text-link" href="../docs/examples/harbor-line-press/">Open full build <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="preview-frame preview-frame-dark">
+            <iframe src="../docs/examples/harbor-line-press/" title="Preview of the fictional Harbor Line Press example" loading="lazy"></iframe>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="evidence section-shell" id="evidence" aria-labelledby="evidence-title">
+      <div class="evidence-heading" data-reveal>
+        <p class="eyebrow">Bounded evidence</p>
+        <h2 id="evidence-title">Show the receipts.<br>Keep the claims small.</h2>
+        <p>These figures are read from the repository’s exact test-count constant and checked-in retrieval record when this page is built.</p>
+      </div>
+
+      <dl class="evidence-grid" data-reveal>
+        <div><dt>Public tests</dt><dd>%%TEST_COUNT%%</dd><small>exact copied-suite count</small></div>
+        <div><dt>Synthetic directions</dt><dd>%%DOCUMENT_COUNT%%</dd><small>finite authored corpus</small></div>
+        <div><dt>Authored queries</dt><dd>%%QUERY_COUNT%%</dd><small>20 non-seeded + two probes</small></div>
+        <div><dt>Semantic recall@5</dt><dd>%%SEMANTIC_RECALL%%</dd><small>authored benchmark</small></div>
+        <div><dt>Semantic nDCG@5</dt><dd>%%SEMANTIC_NDCG%%</dd><small>stored 256-d fixture</small></div>
+      </dl>
+
+      <details class="limits" data-reveal>
+        <summary>Limits of this public proof</summary>
+        <div>
+          <p>The corpus, labels, queries, and examples are synthetic and author-created. The benchmark is a self-consistency measurement, not evidence of production quality or scale.</p>
+          <p>No outside user, contributor, package consumer, testimonial, or production adoption is claimed. Human taste approval remains pending.</p>
+          <p>The exact recorded 256-dimension fixture verifies offline. Recreating the original 4096-dimension observation requires the same local embedding model and is not claimed to be bit-identical.</p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer section-shell">
+    <div>
+      <span class="wordmark"><span class="wordmark-mark" aria-hidden="true">K</span><span>Kannon</span></span>
+      <p>A small, inspectable public runtime extracted from a larger private system.</p>
+    </div>
+    <div class="footer-links">
+      <a href="../docs/extension-guide.html">Extension guide</a>
+      <a href="#evidence">Evidence boundary</a>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="./runtime.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 680" role="img" aria-labelledby="title desc" data-art-provenance="original-redrawn">
+  <title id="title">Kannon constraint press</title>
+  <desc id="desc">Five labeled stages travel through rails and a central press, ending as a verified static bundle.</desc>
+  <rect width="720" height="680" fill="#efe2cf"/>
+  <rect x="40" y="40" width="640" height="600" fill="#f8f0e4" stroke="#18140f" stroke-width="2"/>
+  <path d="M40 126h640M40 554h640" stroke="#18140f" stroke-width="1" opacity=".3"/>
+  <path d="M94 172h532M94 508h532" stroke="#a57832" stroke-width="4"/>
+  <path d="M122 172v336M206 172v336M290 172v336M430 172v336M514 172v336M598 172v336" stroke="#18140f" stroke-width="1" opacity=".24"/>
+  <rect x="272" y="126" width="176" height="428" fill="#18140f"/>
+  <rect x="292" y="154" width="136" height="372" fill="#2a221a" stroke="#a57832" stroke-width="2"/>
+  <rect x="312" y="220" width="96" height="240" fill="#f8f0e4"/>
+  <rect x="324" y="235" width="72" height="210" fill="#efe2cf" stroke="#18140f"/>
+  <path d="M324 292h72M324 340h72M324 388h72" stroke="#18140f" opacity=".3"/>
+  <path d="M344 154v-54h32v54M332 98h56" stroke="#18140f" stroke-width="8" fill="none"/>
+  <rect x="316" y="80" width="88" height="26" fill="#8c2f24" stroke="#18140f" stroke-width="2"/>
+  <path d="M94 235h178M448 235h178M94 340h178M448 340h178M94 445h178M448 445h178" stroke="#18140f" stroke-width="2"/>
+  <circle cx="122" cy="235" r="8" fill="#8c2f24"/>
+  <circle cx="206" cy="340" r="8" fill="#a57832"/>
+  <circle cx="122" cy="445" r="8" fill="#a57832"/>
+  <circle cx="514" cy="235" r="8" fill="#a57832"/>
+  <circle cx="598" cy="445" r="8" fill="#8c2f24"/>
+  <g fill="#18140f" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">
+    <text x="94" y="218">01 · BRIEF</text>
+    <text x="94" y="323">02 · RETRIEVE</text>
+    <text x="94" y="428">03 · CONSTRAIN</text>
+    <text x="486" y="218">04 · RENDER</text>
+    <text x="506" y="428">05 · VERIFY</text>
+  </g>
+  <g fill="#f8f0e4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="2" text-anchor="middle">
+    <text x="360" y="190">BOUNDED RUNTIME</text>
+    <text x="360" y="490">DIGEST-BOUND</text>
+  </g>
+  <g fill="#5a3a2e" font-family="Georgia, serif" font-size="15">
+    <text x="94" y="584">Authored direction enters as data.</text>
+    <text x="94" y="610">Authority stays outside the renderer.</text>
+  </g>
+  <path d="M592 578h34v34h-34zM601 595l7 7 13-16" fill="none" stroke="#8c2f24" stroke-width="3"/>
+</svg>

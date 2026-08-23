@@ -1,0 +1,27 @@
+Kannon Flagship Lab
+Copyright (c) 2026 Zaid Martinez
+
+The MIT License covers the software, documentation, and original vector artwork
+included in this repository. It does not relicense any external website,
+third-party record, photograph, typeface, brand, or source artifact mentioned
+only for provenance.
+
+The evidence directory contains newly written factual summaries of a synthetic
+technical canary recorded in the source project at commit
+bd471436694792102fa86b038bcfa8392248614b. The source filmstrips, generated
+canary media, private run outputs, and public-reference capture records are not
+redistributed here. Their hashes are identifiers, not license grants.
+
+"Northline Air Co." was a synthetic source canary. "Morrow & Pine Air" is the
+fictional identity created for this public demo. Neither name represents a
+customer, operating business, endorsement, or commercial relationship.
+
+The demo uses system fonts and locally authored vector artwork. It makes no
+external asset or font request.
+
+The recorded semantic-retrieval fixture was generated locally with
+Qwen3-Embedding-8B. The model is distributed under Apache-2.0; this repository
+does not redistribute the model. Official model card and license:
+
+https://huggingface.co/Qwen/Qwen3-Embedding-8B/tree/main
+https://huggingface.co/Qwen/Qwen3-Embedding-8B/blob/main/LICENSE

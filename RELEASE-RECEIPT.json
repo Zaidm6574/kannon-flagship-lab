@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "receipt_id": "kannon-flagship-lab-release-v2",
+  "repository": "kannon-flagship-lab",
+  "status": "SOURCE_CLEAN_AUTOMATED_BOUNDARY_PASS",
+  "source": {
+    "commit": "8344afc40a94d42fbbcc4a815349635d721af3d2",
+    "clean": true,
+    "worktree_status": "clean"
+  },
+  "generator": {
+    "name": "flagship-public-cut",
+    "version": 2,
+    "authority": "record-only",
+    "standalone_verifier_sha256": "b508a3d708b865ec5a76b44ce1efdab93cf6be23d44677209a7e428345a20330",
+    "boundary_sha256": "cbaa344ce9123bbb33dfc5bc82e05b5b44a1ce204eb993ec7529a5269410d83f"
+  },
+  "payload": {
+    "algorithm": "sha256",
+    "ordering": "ascending UTF-8 path bytes",
+    "record_format": "utf8(path) + NUL + ascii(mode) + NUL + lowercase sha256(file bytes) + LF",
+    "excludes": [
+      "RELEASE-RECEIPT.json"
+    ],
+    "file_count": 90,
+    "sha256": "03fe8d9f7fa9ee8234dc8ca2986dd4605e69b3ce416ace3f473ea1a46bae70d1"
+  },
+  "verification": {
+    "command": "node scripts/verify-public.mjs --root . --expect-source-sha 8344afc40a94d42fbbcc4a815349635d721af3d2 --require-clean-receipt --require-publication-authorization --expect-publication-target Zaidm6574/kannon-flagship-lab",
+    "expected_source_sha": "8344afc40a94d42fbbcc4a815349635d721af3d2",
+    "require_clean_receipt": true,
+    "require_publication_authorization": true,
+    "expected_publication_target": "Zaidm6574/kannon-flagship-lab",
+    "status": "pass"
+  },
+  "publication": {
+    "authorized": true,
+    "authority": "external-human",
+    "scope": {
+      "source_commit": "8344afc40a94d42fbbcc4a815349635d721af3d2",
+      "payload_sha256": "03fe8d9f7fa9ee8234dc8ca2986dd4605e69b3ce416ace3f473ea1a46bae70d1",
+      "provider": "github",
+      "target": "Zaidm6574/kannon-flagship-lab",
+      "visibility": "public",
+      "pages": {
+        "branch": "main",
+        "directory": "docs"
+      }
+    }
+  },
+  "human_review": {
+    "taste": "pending"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "kind": "github-pages-synthetic-demo-build",
+  "authority": "deterministic-build-evidence-only",
+  "synthetic": true,
+  "humanTaste": "pending",
+  "rendererId": "kannon-flagship-public-runtime-v1",
+  "inputSha256": "859c8e4b15e148d58bd20bc3c65b37ace6243fccdf7631de6b11d1238d31594c",
+  "directionTrace": {
+    "directions": [
+      {
+        "authority": "normative",
+        "citation": {
+          "charEnd": 136,
+          "charStart": 28,
+          "documentId": "dd-008",
+          "documentSha256": "a5b473d087bc85145c6070d8024b1b29301ddf025b191148c48239bb305eff0c",
+          "quote": "The palette is a nine-step warm neutral ramp with a single saturated accent reserved for the primary action.",
+          "quoteSha256": "83b5cff2ef843d8b99fbcc6884e097222f1685e36d84adccede9b75fd154cf4c"
+        },
+        "documentId": "dd-008",
+        "documentSha256": "a5b473d087bc85145c6070d8024b1b29301ddf025b191148c48239bb305eff0c",
+        "rank": 1,
+        "status": "active",
+        "title": "Warm neutral palette ladder"
+      },
+      {
+        "authority": "normative",
+        "citation": {
+          "charEnd": 45,
+          "charStart": 0,
+          "documentId": "dd-001",
+          "documentSha256": "45cd5a0b59ad255177afea013ece025ce69940edf1733409236032ed364b99b1",
+          "quote": "Settled marketing hero with no ambient motion",
+          "quoteSha256": "76b0584d9935c8a6aaf29de222cd924a295b747672645895aa75175ac2ede2a0"
+        },
+        "documentId": "dd-001",
+        "documentSha256": "45cd5a0b59ad255177afea013ece025ce69940edf1733409236032ed364b99b1",
+        "rank": 2,
+        "status": "active",
+        "title": "Settled marketing hero with no ambient motion"
+      }
+    ],
+    "fixture": {
+      "corpusSha256": "7b2e1aa214b450fd105380903eb27aa2128f351258afec23b437992f36658745",
+      "fileSha256": "a306c490afd13d19d0f7637531459e0446e6de45a929bcf07e5779efdc1708d0",
+      "id": "design-directions-v1",
+      "querySha256": "132d5a024bf97e3db5112d308c9c0d0adabcb230210c81c987f70203eb43c3ff"
+    },
+    "kind": "flagship-direction-trace",
+    "pipelineId": "kannon-retrieval-to-render-v1",
+    "query": {
+      "filters": {
+        "surface": "marketing-site"
+      },
+      "id": "q-08",
+      "inputSha256": "fcaab3ac64ee434b8bd83cd4749415f9fa3e1ad07589f10503153349aa474928",
+      "mode": "semantic",
+      "topK": 2
+    },
+    "schemaVersion": 1,
+    "selection": {
+      "considered": 18,
+      "eligibleIdsSha256": "659231303164aaad6aa3e1e19f68b0a1150fe4ba44a298fb8466c9c2c0e5b6bd",
+      "rankedIdsSha256": "a12ef9119f86c14688503451d0b7ac3a95d9579eb9cb488b3cbd8ccc600e981a",
+      "rejectedSha256": "ed278d1999b5ee7379b30a4abf0c708a51a1229f84400a6707db400f745954b4",
+      "selectedCount": 2
+    },
+    "traceSha256": "39b23a6dc2603b455885dfc27c2b1898a5bfd4fe3d4a39fa94a013d9d01ed3eb"
+  },
+  "entrypoint": "index.html",
+  "files": {
+    "favicon.svg": {
+      "mediaType": "image/svg+xml",
+      "encoding": "utf8",
+      "byteSize": 271,
+      "sha256": "1d32eedefe41261d09284e9740dcf41184085caa78bca63d057816fafad3c09a"
+    },
+    "index.html": {
+      "mediaType": "text/html",
+      "encoding": "utf8",
+      "byteSize": 13316,
+      "sha256": "9b1b4626adc8a7535ba7fecec74ee4269d2834779d6352d4a9e34ba7b566e21d"
+    },
+    "runtime.js": {
+      "mediaType": "text/javascript",
+      "encoding": "utf8",
+      "byteSize": 3797,
+      "sha256": "f42889b4e39d2c34e2e935ccb37a4c1940b0ab25ac5f8afae14a81ae285e3075"
+    },
+    "styles.css": {
+      "mediaType": "text/css",
+      "encoding": "utf8",
+      "byteSize": 16302,
+      "sha256": "955518211501d6b509b1caf559fb38d05a1812b600696f883c941dd2e69effba"
+    }
+  }
+}

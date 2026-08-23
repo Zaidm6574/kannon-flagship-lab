@@ -1,0 +1,22 @@
+{
+  "name": "kannon-flagship-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Synthetic, deterministic flagship acceptance lab with a fail-closed public boundary.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.10"
+  },
+  "scripts": {
+    "build": "node scripts/build-demo.mjs && node examples/harbor-line-press/build.mjs --out docs/examples/harbor-line-press && node scripts/build-showcase.mjs --out docs",
+    "build:check": "node scripts/build-demo.mjs --check && node examples/harbor-line-press/build.mjs --out docs/examples/harbor-line-press --check && node scripts/build-showcase.mjs --out docs --check",
+    "example:harbor": "node examples/harbor-line-press/build.mjs --out docs/examples/harbor-line-press --check",
+    "retrieval:check": "node scripts/build-retrieval-fixture.mjs",
+    "smoke:consumer": "node scripts/smoke-clean-consumer.mjs",
+    "test": "node --test tests/consumer-*.test.mjs tests/demo-*.test.mjs tests/pipeline-*.test.mjs tests/quality-gate.test.mjs tests/retrieval-*.test.mjs tests/runtime-*.test.mjs tests/showcase-*.test.mjs",
+    "test:release": "node --test tests/public-boundary.test.mjs",
+    "verify": "node scripts/verify-public.mjs --root .",
+    "check": "npm test && npm run build:check && npm run retrieval:check && npm run smoke:consumer"
+  }
+}

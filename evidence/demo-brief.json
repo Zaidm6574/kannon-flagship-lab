@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "kind": "synthetic-service-brief",
+  "slug": "morrow-pine-air",
+  "metadata": {
+    "fixtureId": "morrow-pine-air",
+    "synthetic": true,
+    "redistributable": true,
+    "label": "Synthetic home-service demonstration",
+    "notice": "Synthetic demo — Morrow & Pine Air is fictional; no services, customers, reviews, or outcomes are claimed."
+  },
+  "identity": {
+    "name": "Morrow & Pine Air",
+    "tagline": "Airflow study — one warm room, measured before anything is replaced",
+    "disclosure": "Synthetic demo — Morrow & Pine Air is fictional; no services, customers, reviews, or outcomes are claimed."
+  },
+  "hero": {
+    "eyebrow": "Home climate, thoughtfully handled",
+    "headline": "Quiet rooms, even when the heat stays.",
+    "body": "Cooling repair, seasonal care, and airflow diagnostics for older homes — explained before the work begins.",
+    "primaryCta": {
+      "id": "request-visit",
+      "label": "Plan a comfort visit",
+      "href": "#contact"
+    }
+  },
+  "proof": {
+    "heading": "What this demo can prove",
+    "summary": "The same synthetic brief and contract produce the same static file bytes. Automated browser checks may reject a defect; they cannot approve taste or claim an outcome.",
+    "items": [
+      {
+        "id": "authority",
+        "label": "Renderer authority",
+        "value": "Data only",
+        "note": "No filesystem, network, browser, package-manager, or release authority exists inside renderFlagship."
+      },
+      {
+        "id": "determinism",
+        "label": "Rendering",
+        "value": "Deterministic",
+        "note": "Inputs and output files are digest-bound; the demo build renders twice and rejects byte drift."
+      },
+      {
+        "id": "browser-floor",
+        "label": "Browser gates",
+        "value": "Reject only",
+        "note": "A green machine floor means no configured reject fired. It is not taste approval, certification, or production evidence."
+      },
+      {
+        "id": "human-gate",
+        "label": "Human taste",
+        "value": "Pending",
+        "note": "Zaid remains the final visual gate for the exact published artifact."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "listen",
+      "kicker": "The first visit",
+      "heading": "Start with the room that never settles.",
+      "body": "Walk the space, trace the return path, and compare what the thermostat says with what the room is actually doing.",
+      "facts": [
+        {
+          "id": "walkthrough",
+          "label": "Walk-through",
+          "value": "Thermostat, supply, return, and room-by-room comfort check"
+        },
+        {
+          "id": "before-work",
+          "label": "Before work",
+          "value": "Findings and next steps explained in plain language"
+        }
+      ],
+      "asset": {
+        "src": "assets/airflow-study.svg",
+        "alt": "Locally redrawn cutaway study of airflow through a fictional home",
+        "caption": "Original vector study — no client or third-party media"
+      }
+    },
+    {
+      "id": "diagnose",
+      "kicker": "A measured plan",
+      "heading": "Fix the cause before replacing the symptom.",
+      "body": "The demo journey separates observation, diagnosis, and options so a homeowner can see where the recommendation came from.",
+      "facts": [
+        {
+          "id": "observe",
+          "label": "Observe",
+          "value": "Temperature, airflow, sound, and equipment condition"
+        },
+        {
+          "id": "decide",
+          "label": "Decide",
+          "value": "A small set of choices with scope visible before selection"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "record",
+      "kicker": "The service note",
+      "heading": "Leave the house with a record, not a mystery.",
+      "body": "A concise handoff keeps the completed work, open questions, and useful watch points together after the visit.",
+      "facts": [
+        {
+          "id": "changed",
+          "label": "What changed",
+          "value": "The completed task, written without inflated outcome language"
+        },
+        {
+          "id": "watch",
+          "label": "What to watch",
+          "value": "Simple observations that can inform a later conversation"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "proof",
+      "kicker": "Under the surface",
+      "heading": "A calm page with a strict machine floor.",
+      "body": "Server-visible content carries the core task. Finite motion adds rhythm; reduced motion keeps the settled geometry and the same information.",
+      "facts": [
+        {
+          "id": "core",
+          "label": "Core path",
+          "value": "Native heading and anchor remain usable without JavaScript"
+        },
+        {
+          "id": "motion",
+          "label": "Motion policy",
+          "value": "Finite transform and opacity only; no ambient loop"
+        }
+      ],
+      "asset": null
+    }
+  ],
+  "finale": {
+    "kicker": "A quieter next step",
+    "heading": "Bring the room that bothers you most.",
+    "body": "This anchor demonstrates the customer path without submitting a form, contacting a business, or claiming an external result.",
+    "primaryCta": {
+      "id": "request-visit",
+      "label": "Plan a comfort visit",
+      "href": "#contact"
+    }
+  },
+  "palette": {
+    "ground": "#F0EADF",
+    "paper": "#FFFDF8",
+    "ink": "#171815",
+    "muted": "#5E584F",
+    "accent": "#983A2B",
+    "accentInk": "#FFFDF8"
+  }
+}

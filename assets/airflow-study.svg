@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" role="img" aria-labelledby="title description" data-art-provenance="original-redrawn">
+  <title id="title">Cutaway airflow study for a fictional home</title>
+  <desc id="description">A locally drawn architectural diagram showing a quiet room, an air return, a service path, and three measured airflow points.</desc>
+  <rect width="960" height="1200" fill="#d8d0c1"/>
+  <rect x="54" y="54" width="852" height="1092" fill="#eee9df" stroke="#1b1b18" stroke-width="2"/>
+  <path d="M124 371 480 132 836 371v526H124Z" fill="#f7f3eb" stroke="#1b1b18" stroke-width="5"/>
+  <path d="M124 371h712M480 132v765M124 655h712" fill="none" stroke="#1b1b18" stroke-width="2"/>
+  <path d="M205 468h177v187H205zM578 468h177v187H578z" fill="#d8d0c1" stroke="#1b1b18" stroke-width="2"/>
+  <path d="M227 499h133M227 530h133M227 561h133M227 592h133M600 499h133M600 530h133M600 561h133M600 592h133" stroke="#1b1b18" stroke-width="2"/>
+  <rect x="402" y="720" width="156" height="177" fill="#1b1b18"/>
+  <path d="M423 749h114v24H423zM423 795h114v24H423zM423 841h68" fill="none" stroke="#eee9df" stroke-width="7"/>
+  <path d="M480 720V393M480 393H294M480 393h186" fill="none" stroke="#9d3f2f" stroke-width="15" stroke-linecap="square"/>
+  <path d="m283 393 31-20v40ZM677 393l-31-20v40ZM480 378l-20 31h40Z" fill="#9d3f2f"/>
+  <circle cx="294" cy="393" r="37" fill="#f7f3eb" stroke="#9d3f2f" stroke-width="8"/>
+  <circle cx="666" cy="393" r="37" fill="#f7f3eb" stroke="#9d3f2f" stroke-width="8"/>
+  <circle cx="480" cy="393" r="37" fill="#f7f3eb" stroke="#9d3f2f" stroke-width="8"/>
+  <path d="M54 1004h852M124 951h712" stroke="#1b1b18" stroke-width="2"/>
+  <g fill="#1b1b18">
+    <rect x="124" y="976" width="240" height="10"/>
+    <rect x="390" y="976" width="82" height="10"/>
+    <rect x="498" y="976" width="338" height="10"/>
+    <rect x="124" y="1029" width="505" height="4"/>
+    <rect x="124" y="1053" width="380" height="4"/>
+  </g>
+  <g fill="#9d3f2f">
+    <rect x="666" y="1023" width="170" height="16"/>
+    <rect x="666" y="1050" width="110" height="8"/>
+  </g>
+  <g fill="none" stroke="#1b1b18" stroke-width="2">
+    <circle cx="109" cy="109" r="23"/>
+    <path d="M92 109h34M109 92v34"/>
+    <circle cx="851" cy="109" r="23"/>
+    <path d="M834 109h34M851 92v34"/>
+    <circle cx="109" cy="1091" r="23"/>
+    <path d="M92 1091h34M109 1074v34"/>
+    <circle cx="851" cy="1091" r="23"/>
+    <path d="M834 1091h34M851 1074v34"/>
+  </g>
+</svg>

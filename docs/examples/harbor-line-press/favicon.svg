@@ -1,0 +1,5 @@
+<svg viewBox="0 0 64 64" role="img" aria-label="Harbor Line Press mark">
+  <rect width="64" height="64" rx="8" fill="#e8f1ec"/>
+  <path d="M14 42V22h9l9 12 9-12h9v20h-7V31L32 45 21 31v11z" fill="#101b1d"/>
+  <path d="M12 12h16" stroke="#6fd0bd" stroke-width="4"/>
+</svg>

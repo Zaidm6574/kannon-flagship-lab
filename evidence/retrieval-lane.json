@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "record_id": "kannon-flagship-retrieval-lane-v1",
+  "subject": "public synthetic semantic-retrieval lane",
+  "status": "observed",
+  "authority": {
+    "generation": "machine-recorded local model output",
+    "approval": "none; automation in this repository can reject, never approve",
+    "human_taste": "pending",
+    "scope": "automation in this lane may reject a candidate; it may not approve taste, authorize a release, or promote a document"
+  },
+  "model": {
+    "reference": "qwen3-embedding:8b",
+    "local_model_id": "64b933495768",
+    "local_digest_sha256": "64b933495768fbd3b87c20583d379728a07471e0c66733a9df87cd1901b3c44b",
+    "architecture": "qwen3",
+    "parameter_size": "7.6B",
+    "quantization": "Q4_K_M",
+    "reported_embedding_length": 4096,
+    "full_dimensions": 4096,
+    "stored_dimensions": 256,
+    "truncation": "matryoshka-prefix-renormalized",
+    "license": "Apache-2.0",
+    "model_card_url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/tree/main",
+    "license_source": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/blob/main/LICENSE"
+  },
+  "corpus": {
+    "nature": "fully synthetic, authored in this repository",
+    "document_count": 18,
+    "query_count": 22,
+    "corpus_digest_sha256": "7b2e1aa214b450fd105380903eb27aa2128f351258afec23b437992f36658745",
+    "query_digest_sha256": "132d5a024bf97e3db5112d308c9c0d0adabcb230210c81c987f70203eb43c3ff",
+    "label_provenance": "gold sets are author-assigned by construction, not independent human annotation"
+  },
+  "fixture": {
+    "repository_location": "fixtures/retrieval/design-directions.v1.json",
+    "sha256": "a306c490afd13d19d0f7637531459e0446e6de45a929bcf07e5779efdc1708d0",
+    "byte_size": 61663,
+    "encoding": "base64-float32le"
+  },
+  "invariant": {
+    "statement": "deterministic eligibility runs first; ranking may only permute the eligible set",
+    "enforced_by": "packages/retrieval/search.mjs assertReorderingOnly, called on every search",
+    "never": [
+      "add a document",
+      "remove a document",
+      "change status, authority, surface, motion tier, or contrast floor"
+    ]
+  },
+  "metrics": {
+    "k": 5,
+    "lexical": {
+      "recall_at_5": 0.878788,
+      "precision_at_5": 0.218182,
+      "ndcg_at_5": 0.852085,
+      "mrr": 0.876894
+    },
+    "semantic": {
+      "recall_at_5": 0.984849,
+      "precision_at_5": 0.254545,
+      "ndcg_at_5": 0.962847,
+      "mrr": 0.977273
+    },
+    "hybrid": {
+      "recall_at_5": 0.969697,
+      "precision_at_5": 0.245455,
+      "ndcg_at_5": 0.922014,
+      "mrr": 0.931818
+    },
+    "seeded_split": {
+      "seeded_query_ids": [
+        "q-10",
+        "q-22"
+      ],
+      "seeded": {
+        "lexical": {
+          "query_count": 2,
+          "recall_at_5": 0,
+          "ndcg_at_5": 0,
+          "mrr": 0.145834
+        },
+        "semantic": {
+          "query_count": 2,
+          "recall_at_5": 1,
+          "ndcg_at_5": 1,
+          "mrr": 1
+        }
+      },
+      "natural": {
+        "lexical": {
+          "query_count": 20,
+          "recall_at_5": 0.966667,
+          "ndcg_at_5": 0.937294,
+          "mrr": 0.95
+        },
+        "semantic": {
+          "query_count": 20,
+          "recall_at_5": 0.983333,
+          "ndcg_at_5": 0.959131,
+          "mrr": 0.975
+        }
+      }
+    },
+    "lexical_vs_semantic_top_k_agreement": 0.863636
+  },
+  "truncation_check": {
+    "compared": "4096-dimension baseline vs 256-dimension stored prefix",
+    "method": "leading-prefix truncation followed by L2 renormalization",
+    "full_dimension_metrics": {
+      "k": 5,
+      "lexical": {
+        "recall_at_5": 0.878788,
+        "precision_at_5": 0.218182,
+        "ndcg_at_5": 0.852085,
+        "mrr": 0.876894
+      },
+      "semantic": {
+        "recall_at_5": 0.984849,
+        "precision_at_5": 0.254545,
+        "ndcg_at_5": 0.962895,
+        "mrr": 0.977273
+      },
+      "hybrid": {
+        "recall_at_5": 0.984849,
+        "precision_at_5": 0.254545,
+        "ndcg_at_5": 0.925536,
+        "mrr": 0.924242
+      },
+      "seeded_split": {
+        "seeded_query_ids": [
+          "q-10",
+          "q-22"
+        ],
+        "seeded": {
+          "lexical": {
+            "query_count": 2,
+            "recall_at_5": 0,
+            "ndcg_at_5": 0,
+            "mrr": 0.145834
+          },
+          "semantic": {
+            "query_count": 2,
+            "recall_at_5": 1,
+            "ndcg_at_5": 0.959861,
+            "mrr": 1
+          }
+        },
+        "natural": {
+          "lexical": {
+            "query_count": 20,
+            "recall_at_5": 0.966667,
+            "ndcg_at_5": 0.937294,
+            "mrr": 0.95
+          },
+          "semantic": {
+            "query_count": 20,
+            "recall_at_5": 0.983333,
+            "ndcg_at_5": 0.963198,
+            "mrr": 0.975
+          }
+        }
+      },
+      "lexical_vs_semantic_top_k_agreement": 0.881818
+    },
+    "stored_dimension_metrics": {
+      "k": 5,
+      "lexical": {
+        "recall_at_5": 0.878788,
+        "precision_at_5": 0.218182,
+        "ndcg_at_5": 0.852085,
+        "mrr": 0.876894
+      },
+      "semantic": {
+        "recall_at_5": 0.984849,
+        "precision_at_5": 0.254545,
+        "ndcg_at_5": 0.962847,
+        "mrr": 0.977273
+      },
+      "hybrid": {
+        "recall_at_5": 0.969697,
+        "precision_at_5": 0.245455,
+        "ndcg_at_5": 0.922014,
+        "mrr": 0.931818
+      },
+      "seeded_split": {
+        "seeded_query_ids": [
+          "q-10",
+          "q-22"
+        ],
+        "seeded": {
+          "lexical": {
+            "query_count": 2,
+            "recall_at_5": 0,
+            "ndcg_at_5": 0,
+            "mrr": 0.145834
+          },
+          "semantic": {
+            "query_count": 2,
+            "recall_at_5": 1,
+            "ndcg_at_5": 1,
+            "mrr": 1
+          }
+        },
+        "natural": {
+          "lexical": {
+            "query_count": 20,
+            "recall_at_5": 0.966667,
+            "ndcg_at_5": 0.937294,
+            "mrr": 0.95
+          },
+          "semantic": {
+            "query_count": 20,
+            "recall_at_5": 0.983333,
+            "ndcg_at_5": 0.959131,
+            "mrr": 0.975
+          }
+        }
+      },
+      "lexical_vs_semantic_top_k_agreement": 0.863636
+    },
+    "semantic_top_k_agreement": 0.945455,
+    "reproducible_offline": false,
+    "reproduction_note": "Only the 256-dimension side is stored. The 4096-dimension figures are a generation-time observation and can only be re-derived by rerunning this script with --execute against the same local model."
+  },
+  "verification": {
+    "offline": true,
+    "commands": [
+      "node --test tests/retrieval-fixture.test.mjs tests/retrieval-invariants.test.mjs tests/retrieval-metrics.test.mjs tests/retrieval-mutation.test.mjs",
+      "node scripts/build-retrieval-fixture.mjs"
+    ],
+    "model_call_in_verify": false
+  },
+  "limits": [
+    "The corpus, the queries, and the gold labels are synthetic and written by the same author, so every metric here is a self-consistency measurement of an authored benchmark.",
+    "Eighteen documents and twenty-two queries cannot estimate behaviour at corpus scale; absolute numbers do not transfer.",
+    "Two queries are seeded to defeat term overlap. They demonstrate that the semantic lane can recover a case the lexical lane misses; they are not evidence of how often that happens naturally.",
+    "The embedding step is a local model call and is not guaranteed bit-identical across runs, hosts, or model reinstalls. Only the recorded fixture is reproducible.",
+    "Metrics at 4096 dimensions were observed at generation time and cannot be re-derived offline; only the 256-dimension side is stored.",
+    "No relevance judgement, latency figure, throughput figure, or cost figure from any other system is claimed here.",
+    "Human taste is pending. No result in this lane is an approval."
+  ]
+}

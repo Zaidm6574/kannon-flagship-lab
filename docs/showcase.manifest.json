@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "kind": "kannon-public-showcase-build",
+  "authority": "deterministic-build-evidence-only",
+  "synthetic": true,
+  "adoption": "pending",
+  "humanTaste": "pending",
+  "entrypoint": "index.html",
+  "evidence": {
+    "exactPublicTestCount": 121,
+    "retrievalRecordId": "kannon-flagship-retrieval-lane-v1",
+    "retrievalFixtureSha256": "a306c490afd13d19d0f7637531459e0446e6de45a929bcf07e5779efdc1708d0"
+  },
+  "files": {
+    "assets/constraint-press.svg": {
+      "mediaType": "image/svg+xml",
+      "encoding": "utf8",
+      "byteSize": 2618,
+      "sha256": "a0e956013d1cacd7798a0e821acf9ec9e35be8ece689ba1c379be3bc2eb3fae9"
+    },
+    "favicon.svg": {
+      "mediaType": "image/svg+xml",
+      "encoding": "utf8",
+      "byteSize": 338,
+      "sha256": "a789242c50c79f92c63ed668f0d942dd8e6fa54c3d5004c07cbb69cd3c750d36"
+    },
+    "index.html": {
+      "mediaType": "text/html",
+      "encoding": "utf8",
+      "byteSize": 9773,
+      "sha256": "d446ae525824e57b7d4477fa1e6034f13b987940a961a375efa29543e6a1c14b"
+    },
+    "runtime.js": {
+      "mediaType": "text/javascript",
+      "encoding": "utf8",
+      "byteSize": 796,
+      "sha256": "cbbe139f73f15e76d23dcc8bc44eeb3798d3a98d13d3426ee9b444e84a28240f"
+    },
+    "styles.css": {
+      "mediaType": "text/css",
+      "encoding": "utf8",
+      "byteSize": 15490,
+      "sha256": "99c3329e4bbdce8d6f0d1ebcfe0429cb4ed296cc510b5fadd922a05ca046fcc1"
+    }
+  }
+}

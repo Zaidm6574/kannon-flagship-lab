@@ -1,0 +1,48 @@
+name: Feedback or question
+description: Say what is confusing, unconvincing, missing, or overclaimed.
+title: "[feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Disagreement about what the evidence supports is in scope. If a claim in
+        this repository reads as stronger than what is actually shown, that is a
+        defect and it is worth an issue.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback is this
+      options:
+        - A claim here reads as stronger than the evidence behind it
+        - The documentation is unclear or incomplete
+        - The interface is awkward to extend
+        - The visual result is weak or generic
+        - A question about scope or intent
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: subject
+    attributes:
+      label: Which file, page, or claim
+      description: A path, a heading, or a quoted sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: What you think is wrong or missing
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: What would be better
+      description: Optional. A sharper sentence, a different default, a check that should exist.
+  - type: markdown
+    attributes:
+      value: |
+        Visual taste feedback is read and taken seriously, and it is not a gate.
+        The final visual call belongs to the author and is not delegated to
+        issues, scores, or model critiques.

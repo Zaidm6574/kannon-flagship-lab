@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "kind": "historical-source-evidence-summary",
+  "authority": "technical-evidence-only",
+  "referenceOnly": true,
+  "sourceCommit": "bd471436694792102fa86b038bcfa8392248614b",
+  "sourceSubject": {
+    "name": "v27 Northline Air synthetic canary",
+    "synthetic": true,
+    "subjectManifestSha256": "2506a2f82095624b03df9942281d7f0df591ca9a2d650917df8ae41f0132b6be",
+    "rendererId": "flagship-full-site-v1",
+    "targetAdapter": "static-service-v1"
+  },
+  "sourceFiles": {
+    "completionReceiptSha256": "4b9230eb2c98ee6c66e23a7d55a918b88fae8d4f43fc578af64f3a3964323f12",
+    "fullSiteReceiptFileSha256": "f206296ac8c1bc2a4a6ccfa7d5132c94a4309a2352d7e8a86637721bc39b5329",
+    "prototypeReceiptFileSha256": "575b9000cbc45e7f18aa071a404cf4343529a055e28e3f409cb67ef4a70de445"
+  },
+  "reportedImmutableIdentifiers": {
+    "prototypeReceiptSha256": "1cae1ec6e2284be79b4cc62f3076c1dd947f18b99e83aa029145913a2a4cf4aa",
+    "fullSiteReceiptSha256": "8ae643dbd3fef53f27b13ed84ccb5df74640d45e96ed2030bdb1bd8279f6ce05",
+    "implementationBundleSha256": "c566d60732bc99fffd4eb2339cc82911957ee734b5e244262a91a44d9375b8b4",
+    "isolatedSiteSha256": "e7ec0d5228f363d5a9d99129a49c350566fc9efa6c7e9d804b7bc4d76c8bd1e9",
+    "browserReportSelfSha256": "dac7eed01c6365132e5b034fb5c25a9cc8965db5a30a8da5fb14dabf2232cc22",
+    "motionReportSelfSha256": "6673e5fa9d0987806bad6a94e743ef1f252077230036fe772c7b1a1aa9a6a06d"
+  },
+  "reportedMachineFloor": {
+    "browserCases": { "passed": 12, "total": 12, "artifacts": 72, "failures": 0 },
+    "motionCases": { "passed": 8, "total": 8, "artifacts": 99, "failures": 0 },
+    "lcpMaximumMilliseconds": 732,
+    "clsMaximum": 0,
+    "minimumTextContrast": 5.3663,
+    "loadedAndSourceJavaScriptBytes": 48171,
+    "staticTreeBytes": 1531939,
+    "trustedLocalClickToPostPaintProxyMilliseconds": 15.6,
+    "inp": "unmeasured"
+  },
+  "referenceFilmstripsNotRedistributed": {
+    "desktopSha256": "792fdd398ccad59f8fafad58347f43ec30b4a3a8ce6e86f666fd3a40e8c626f4",
+    "mobileSha256": "4d63c2034810a42080e7e50fdbcaae050f9f052327724faa236f883cd1100e41",
+    "motionSha256": "58fa86e3e538345f4ea3d4cf88029c96a3b314366be6685fb77c4ea1b771fbe5"
+  },
+  "publicDemo": {
+    "separateSubject": true,
+    "identity": "Morrow & Pine Air",
+    "synthetic": true,
+    "customerDataIncluded": false,
+    "sourceScreenshotsIncluded": false,
+    "sourceGeneratedMediaIncluded": false,
+    "thirdPartyRecordsIncluded": false
+  },
+  "limits": {
+    "humanTasteStatus": "pending",
+    "physicalDeviceEvidence": "not claimed",
+    "fieldPerformance": "unmeasured",
+    "conversion": "unmeasured",
+    "customerAdoption": "unclaimed",
+    "reviews": "unclaimed",
+    "productionStatus": "unclaimed",
+    "accessibilityCertification": "unclaimed",
+    "awards": "unclaimed"
+  }
+}

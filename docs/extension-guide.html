@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extension guide — Kannon Flagship Lab</title>
+<meta name="description" content="How to render your own synthetic brief through the public flagship interface, and which bounds the validator enforces.">
+<style>
+  :root { color-scheme: light dark; --ground: #12100e; --paper: #1b1815; --ink: #f2e9dc; --muted: #b6a894; --rule: #35302a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 2.5rem 1.25rem 5rem; background: var(--ground); color: var(--ink);
+    font: 16px/1.65 ui-serif, Georgia, "Times New Roman", serif; }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 .4rem; }
+  h2 { font-size: 1.25rem; margin: 2.6rem 0 .6rem; border-top: 1px solid var(--rule); padding-top: 1.2rem; }
+  h3 { font-size: 1rem; margin: 1.6rem 0 .4rem; }
+  p, li { color: var(--ink); }
+  .lede, .note { color: var(--muted); }
+  .lede { font-size: 1.05rem; }
+  a { color: inherit; text-underline-offset: .18em; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .88em; }
+  pre { background: var(--paper); border: 1px solid var(--rule); border-radius: .4rem;
+    padding: .9rem 1rem; overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; margin: .8rem 0; font-size: .92rem; }
+  th, td { text-align: left; vertical-align: top; padding: .45rem .6rem; border-bottom: 1px solid var(--rule); }
+  th { color: var(--muted); font-weight: 600; }
+  ol, ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  footer { max-width: 46rem; margin: 3rem auto 0; padding-top: 1.2rem; border-top: 1px solid var(--rule);
+    color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <p class="note"><a href="./index.html">Back to the synthetic demo</a></p>
+  <h1>Extension guide</h1>
+  <p class="lede">Everything a new site needs is two JSON documents and one function call.
+  This page is the short version of what the validator will and will not accept.</p>
+
+  <h2>The interface</h2>
+<pre><code>import { renderFlagship } from './packages/runtime/index.mjs';
+
+const bundle = renderFlagship({ brief, contract });
+bundle.files;            // { 'index.html', 'styles.css', 'runtime.js' } as strings
+bundle.manifest.files;   // per file: mediaType, byteSize, sha256
+bundle.inputSha256;      // digest of the exact canonical inputs</code></pre>
+  <p>The renderer is pure: no filesystem, network, clock, randomness, shell, provider,
+  approval, or release authority. It renders twice internally and throws if the two
+  renders differ by a byte. Writing files is the caller's job, and
+  <code>scripts/build-demo.mjs</code> is the caller both examples use.</p>
+
+  <h2>The two documents</h2>
+  <p><strong>The contract</strong> is fixed. Copy it unchanged from an existing example:
+  it pins the renderer id, the composition grammar, the motion boundary, the accessibility
+  floor, and the extraction provenance. Weakening any term is a rejection, not a setting.</p>
+  <p><strong>The brief</strong> is yours. It carries the identity, the disclosure, the hero,
+  the proof ledger, the chapters, the closing scene, and the palette.</p>
+
+  <h2>Bounds the validator enforces</h2>
+  <table>
+    <thead><tr><th>Field</th><th>Bound</th></tr></thead>
+    <tbody>
+      <tr><td><code>slug</code>, every <code>id</code></td><td>Lowercase, hyphenated, unique across the whole brief</td></tr>
+      <tr><td><code>metadata.label</code></td><td>Must contain the word <em>synthetic</em></td></tr>
+      <tr><td><code>metadata.notice</code></td><td>Must contain the word <em>fictional</em>, and must equal <code>identity.disclosure</code></td></tr>
+      <tr><td><code>proof.items</code></td><td>3 to 6 records, each with a label, a value, and a note</td></tr>
+      <tr><td><code>chapters</code></td><td>3 to 5 chapters, so the page renders 6 to 8 ordered scenes</td></tr>
+      <tr><td><code>chapters[].facts</code></td><td>1 to 4 records per chapter</td></tr>
+      <tr><td><code>chapters[].asset</code></td><td><code>null</code>, or a package-relative path with real alt text and a caption</td></tr>
+      <tr><td><code>finale.primaryCta</code></td><td>Must repeat <code>hero.primaryCta</code> exactly</td></tr>
+      <tr><td>Every string</td><td>Trimmed, non-empty, length-bounded, no dummy or filler tokens</td></tr>
+      <tr><td>Every link</td><td>A fragment or a repository-relative page; no scheme, no leading slash, no <code>..</code></td></tr>
+      <tr><td><code>palette</code></td><td>Six six-digit hex colors, at least five distinct</td></tr>
+      <tr><td>Contrast</td><td>ink on ground, muted on ground, ink on paper, and accent text on accent each at or above 4.5</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Rejections arrive as one <code>BLOCKED_FLAGSHIP_PUBLIC_RENDER</code> error listing
+  every broken term at once, so you fix the set rather than one term per run.</p>
+
+  <h2>Add an example in four steps</h2>
+  <ol>
+    <li>Copy <a href="../examples/harbor-line-press/brief.json">an existing brief</a> and rewrite
+    every string and color for your fictional subject.</li>
+    <li>Copy the contract next to it, unchanged.</li>
+    <li>Copy <a href="../examples/harbor-line-press/build.mjs">the example build script</a>, which does
+    nothing but delegate, and point it at your two documents.</li>
+    <li>Build into a directory you name, then serve it:
+<pre><code>node examples/your-example/build.mjs --out ../scratch/your-example
+python3 -m http.server 4173 -d ../scratch/your-example</code></pre></li>
+  </ol>
+  <p>New files must also be listed in <code>PUBLIC-BOUNDARY.json</code>, in ascending path
+  order, or the boundary verifier rejects the tree. That allowlist is deliberately fail-closed.</p>
+
+  <h2>What the build checks before it writes</h2>
+  <ul>
+    <li>Two renders of identical inputs produce identical bytes.</li>
+    <li>Every emitted file matches its manifest byte count and SHA-256 digest.</li>
+    <li>No output path is absolute, escaping, or otherwise unsafe.</li>
+    <li>The h1, the primary action, the synthetic disclosure, and the open proof ledger are in the served HTML.</li>
+    <li>Every reference stays repository-relative, so the site survives being served from a subpath.</li>
+    <li>The stylesheet removes animation and transition time under reduced motion, and the settled composition is the default state.</li>
+    <li>The motion runtime stays inside its byte ceiling, with no ambient loop and no content mutation.</li>
+  </ul>
+
+  <h2>What none of that proves</h2>
+  <p>The checks are reject-only. A green run can disqualify an artifact; it cannot approve
+  taste, invent a user, claim an outcome, or authorize a release. Human taste is pending and
+  belongs to the author, and external adoption is pending as recorded in the
+  <a href="../evidence/ADOPTION-BOUNDARY.md">adoption boundary</a>.</p>
+</main>
+<footer>
+  <p>Both example subjects are fictional. See <a href="../CONTRIBUTING.md">CONTRIBUTING</a>,
+  the <a href="../examples/README.md">examples index</a>, and the
+  <a href="../README.md">repository README</a>.</p>
+</footer>
+</body>
+</html>

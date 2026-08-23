@@ -1,0 +1,87 @@
+name: Reproduction report
+description: Report what happened when you ran this lab on your own machine.
+title: "[repro] "
+labels: ["reproduction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Unedited output is more useful than a summary. Paste the failure exactly
+        as it printed, including the lines before it.
+
+        Nothing in this repository has been reproduced by anyone other than the
+        author yet. A report that it worked is as valuable as a report that it
+        did not.
+  - type: input
+    id: node-version
+    attributes:
+      label: Node version
+      description: Output of `node --version`. This lab needs 20.10 or newer.
+      placeholder: v20.11.0
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system and architecture
+      placeholder: macOS 15 arm64, Ubuntu 24.04 x86_64, Windows 11 x86_64
+    validations:
+      required: true
+  - type: dropdown
+    id: command
+    attributes:
+      label: Which command
+      options:
+        - node scripts/smoke-clean-consumer.mjs
+        - node scripts/build-demo.mjs --check
+        - node examples/harbor-line-press/build.mjs --out <directory>
+        - node --test tests/...
+        - something else (describe below)
+    validations:
+      required: true
+  - type: textarea
+    id: exact-command
+    attributes:
+      label: Exact command you ran
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Unedited output
+      description: Everything the command printed, including the error and its stack.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome
+      options:
+        - It worked as documented
+        - It worked, but the documentation was wrong or unclear
+        - It failed
+        - It hung or never finished
+    validations:
+      required: true
+  - type: textarea
+    id: modifications
+    attributes:
+      label: Anything you changed first
+      description: Edited files, a brief of your own, a different directory layout, a proxy, an offline machine. Say so even if it seems irrelevant.
+  - type: checkboxes
+    id: honesty
+    attributes:
+      label: Before filing
+      options:
+        - label: The output above is unedited, except for redacting my own paths or names.
+          required: true
+        - label: I understand a passing run here is a machine result, not an approval, endorsement, or claim of use on my part.
+          required: true

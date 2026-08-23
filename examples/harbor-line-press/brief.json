@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "kind": "synthetic-service-brief",
+  "slug": "harbor-line-press",
+  "metadata": {
+    "fixtureId": "harbor-line-press",
+    "synthetic": true,
+    "redistributable": true,
+    "label": "SYNTHETIC CONSUMER EXAMPLE",
+    "notice": "Harbor Line Press is a fictional public demonstration. It has no customers, print orders, storefront, or measured business outcomes."
+  },
+  "identity": {
+    "name": "Harbor Line Press",
+    "tagline": "A synthetic letterpress studio specimen.",
+    "disclosure": "Harbor Line Press is a fictional public demonstration. It has no customers, print orders, storefront, or measured business outcomes."
+  },
+  "hero": {
+    "eyebrow": "Fictional letterpress studio / second consumer example",
+    "headline": "Ink, pressed on purpose.",
+    "body": "This second synthetic page renders a different trade, composition, and palette through the same public interface, without representing a studio, an order, or a client.",
+    "primaryCta": {
+      "id": "read-the-ledger",
+      "label": "Read the synthetic ledger",
+      "href": "#machine-proof"
+    }
+  },
+  "proof": {
+    "heading": "What a second example can prove.",
+    "summary": "Changing the brief changes the subject-specific copy, color, and scene count, while the contract, the digest bindings, and the reject-only authority stay exactly where they were.",
+    "items": [
+      {
+        "id": "interface-reuse",
+        "label": "Interface reuse",
+        "value": "One imported function",
+        "note": "This example calls the same renderRetrievedFlagship({ brief, contract, retrieval }) pipeline the first example calls, with no subject-specific runtime code."
+      },
+      {
+        "id": "no-hardcoded-subject",
+        "label": "No hardcoded subject",
+        "value": "No shared display copy",
+        "note": "No heading, sentence, identifier, or color from the first fixture reaches this page; the renderer holds no subject-specific branch."
+      },
+      {
+        "id": "scene-arithmetic",
+        "label": "Scene arithmetic",
+        "value": "Eight ordered scenes",
+        "note": "Five chapters plus the ground, ledger, and closing scenes exercise the upper bound of the closed composition grammar."
+      },
+      {
+        "id": "same-reject-only-gate",
+        "label": "Same reject-only gate",
+        "value": "Machine floor, human pending",
+        "note": "The shared quality gate can block this example. It cannot approve its taste, claim a user, or authorize a release."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "different-subject",
+      "kicker": "01 / Different subject",
+      "heading": "A second trade, not a re-skin.",
+      "body": "The first example describes a fictional home-comfort service. This one describes a fictional letterpress studio: different industry, different vocabulary, different proof items, different closing action wording. The renderer never learned either subject.",
+      "facts": [
+        {
+          "id": "subject-trade",
+          "label": "Subject trade",
+          "value": "Fictional letterpress and small-run print studio; no shop, order, or customer is represented."
+        },
+        {
+          "id": "shared-code",
+          "label": "Shared code",
+          "value": "Both examples import the identical runtime module and the identical contract values."
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "composition-shift",
+      "kicker": "02 / Composition shift",
+      "heading": "Five chapters change the rhythm.",
+      "body": "The first example carries four chapters and renders seven ordered scenes. This one carries five and renders eight, the maximum the grammar allows. Chapter patterns cycle through folio, split, index, and panorama in one document order.",
+      "facts": [
+        {
+          "id": "scene-count",
+          "label": "Scene count",
+          "value": "Eight scenes here against seven in the first example, from the same bounded contract."
+        },
+        {
+          "id": "pattern-cycle",
+          "label": "Pattern cycle",
+          "value": "A fifth chapter wraps the four-pattern cycle back to folio without breaking reading order."
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "palette-shift",
+      "kicker": "03 / Palette shift",
+      "heading": "Deep ground, cool ink.",
+      "body": "The first example is a warm, pale composition with a rust action color. This one is a deep, cool one with a green action color. Every color in the produced stylesheet comes from this brief, and each contracted text pairing is measured against the contrast floor before the gate will pass.",
+      "facts": [
+        {
+          "id": "palette-source",
+          "label": "Palette source",
+          "value": "Six brief tokens produce every hexadecimal color in the emitted stylesheet, with no extras."
+        },
+        {
+          "id": "contrast-floor",
+          "label": "Contrast floor",
+          "value": "Body, muted, paper, and action pairings are each measured against the contracted minimum ratio."
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "consumer-path",
+      "kicker": "04 / Consumer path",
+      "heading": "A stranger can build this from a copy.",
+      "body": "The consumer smoke copies the documented files into a scratch directory, drops the surrounding environment, and builds both examples there with no install step, no private neighbor directory, and no cached credential. Static checks reject executable external-network paths; they are not packet-level observation.",
+      "facts": [
+        {
+          "id": "clean-copy",
+          "label": "Clean copy",
+          "value": "The build runs against a fresh copy of documented files only, never against the working tree it came from."
+        },
+        {
+          "id": "no-install",
+          "label": "No install step",
+          "value": "There are no runtime dependencies, so the copied tree builds with a supported Node release alone."
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "unproven-adoption",
+      "kicker": "05 / Unproven adoption",
+      "heading": "Two examples are not a user.",
+      "body": "A second example proves the runtime generalizes across briefs. It proves nothing about anyone choosing to use this. External adoption is recorded as pending, and the evidence that would change that is written down rather than implied.",
+      "facts": [
+        {
+          "id": "adoption-status",
+          "label": "Adoption status",
+          "value": "Pending. No external person, team, package registry, or site is claimed by this repository."
+        },
+        {
+          "id": "evidence-needed",
+          "label": "Evidence needed",
+          "value": "An independent reproduction, filed by someone else, with their own command output attached."
+        }
+      ],
+      "asset": null
+    }
+  ],
+  "finale": {
+    "kicker": "Second example complete / adoption pending",
+    "heading": "Copy it, change it, re-run the gate.",
+    "body": "The fastest way to test this claim is to write a third brief and watch the gate either accept your bytes or name the exact term you broke. This fictional studio takes no orders and collects nothing.",
+    "primaryCta": {
+      "id": "read-the-ledger",
+      "label": "Read the synthetic ledger",
+      "href": "#machine-proof"
+    }
+  },
+  "palette": {
+    "ground": "#101b1d",
+    "paper": "#18272b",
+    "ink": "#e8f1ec",
+    "muted": "#9db4ad",
+    "accent": "#6fd0bd",
+    "accentInk": "#0b1a18"
+  }
+}

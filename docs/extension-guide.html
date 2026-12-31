@@ -28,14 +28,20 @@
   li { margin: .35rem 0; }
   footer { max-width: 46rem; margin: 3rem auto 0; padding-top: 1.2rem; border-top: 1px solid var(--rule);
     color: var(--muted); font-size: .9rem; }
+  :root {color-scheme:dark;--ground:#111213;--ink:#f6f5f2;--paper:#1d1e20;--rule:#ffffff36;--muted:#b2b3b4}
+  body {font-family:"Helvetica Neue",Arial,sans-serif;overflow-wrap:anywhere}
+  h1 {font:500 clamp(42px,7vw,84px)/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.05em;margin-top:.8em}
+  h2 {font-size:1.8rem;letter-spacing:-.04em;font-weight:500}
+  a {color:#ff846c}
+  pre {font-size:15px}
+  th,td {padding:.8em .4em}
 </style>
 </head>
 <body>
 <main>
-  <p class="note"><a href="./index.html">Back to the synthetic demo</a></p>
+  <p class="note"><a href="./index.html">← Kannon Flagship Lab</a></p>
   <h1>Extension guide</h1>
-  <p class="lede">Everything a new site needs is two JSON documents and one function call.
-  This page is the short version of what the validator will and will not accept.</p>
+  <p class="lede">Start with the two inputs that shape a page, then add a recorded retrieval query to reproduce the full lab pipeline.</p>
 
   <h2>The interface</h2>
 <pre><code>import { renderFlagship } from './packages/runtime/index.mjs';
@@ -63,6 +69,7 @@ bundle.inputSha256;      // digest of the exact canonical inputs</code></pre>
       <tr><td><code>slug</code>, every <code>id</code></td><td>Lowercase, hyphenated, unique across the whole brief</td></tr>
       <tr><td><code>metadata.label</code></td><td>Must contain the word <em>synthetic</em></td></tr>
       <tr><td><code>metadata.notice</code></td><td>Must contain the word <em>fictional</em>, and must equal <code>identity.disclosure</code></td></tr>
+      <tr><td><code>hero.illustration</code></td><td>Optional. Choose <code>landscape</code> or <code>maritime</code> for an interactive study with local, generated imagery. Omit the field for a plain opening.</td></tr>
       <tr><td><code>proof.items</code></td><td>3 to 6 records, each with a label, a value, and a note</td></tr>
       <tr><td><code>chapters</code></td><td>3 to 5 chapters, so the page renders 6 to 8 ordered scenes</td></tr>
       <tr><td><code>chapters[].facts</code></td><td>1 to 4 records per chapter</td></tr>
@@ -79,11 +86,11 @@ bundle.inputSha256;      // digest of the exact canonical inputs</code></pre>
 
   <h2>Add an example in four steps</h2>
   <ol>
-    <li>Copy <a href="../examples/harbor-line-press/brief.json">an existing brief</a> and rewrite
+    <li>Copy <a href="./source/examples/harbor-line-press/brief.json">an existing brief</a> and rewrite
     every string and color for your fictional subject.</li>
-    <li>Copy the contract next to it, unchanged.</li>
-    <li>Copy <a href="../examples/harbor-line-press/build.mjs">the example build script</a>, which does
-    nothing but delegate, and point it at your two documents.</li>
+    <li>Copy the <a href="./source/examples/harbor-line-press/contract.json">contract</a> and <a href="./source/examples/harbor-line-press/retrieval.json">retrieval settings</a> next to it.</li>
+    <li>Copy <a href="./source/examples/harbor-line-press/build.mjs.txt">the example build script</a>, which does
+    nothing but delegate, and point it at those files.</li>
     <li>Build into a directory you name, then serve it:
 <pre><code>node examples/your-example/build.mjs --out ../scratch/your-example
 python3 -m http.server 4173 -d ../scratch/your-example</code></pre></li>
@@ -106,12 +113,12 @@ python3 -m http.server 4173 -d ../scratch/your-example</code></pre></li>
   <p>The checks are reject-only. A green run can disqualify an artifact; it cannot approve
   taste, invent a user, claim an outcome, or authorize a release. Human taste is pending and
   belongs to the author, and external adoption is pending as recorded in the
-  <a href="../evidence/ADOPTION-BOUNDARY.md">adoption boundary</a>.</p>
+  <a href="./source/evidence/ADOPTION-BOUNDARY.md.txt">adoption boundary</a>.</p>
 </main>
 <footer>
-  <p>Both example subjects are fictional. See <a href="../CONTRIBUTING.md">CONTRIBUTING</a>,
-  the <a href="../examples/README.md">examples index</a>, and the
-  <a href="../README.md">repository README</a>.</p>
+  <p>Both example subjects are fictional. See <a href="./source/CONTRIBUTING.md.txt">CONTRIBUTING</a>,
+  the <a href="./source/examples/README.md.txt">examples index</a>, and the
+  <a href="./source/README.md.txt">repository README</a>.</p>
 </footer>
 </body>
 </html>

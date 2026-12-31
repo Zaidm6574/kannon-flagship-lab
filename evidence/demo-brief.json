@@ -6,27 +6,28 @@
     "fixtureId": "morrow-pine-air",
     "synthetic": true,
     "redistributable": true,
-    "label": "Synthetic home-service demonstration",
-    "notice": "Synthetic demo — Morrow & Pine Air is fictional; no services, customers, reviews, or outcomes are claimed."
+    "label": "Synthetic demo",
+    "notice": "Fictional home service. No bookings or real visits."
   },
   "identity": {
     "name": "Morrow & Pine Air",
-    "tagline": "Airflow study — one warm room, measured before anything is replaced",
-    "disclosure": "Synthetic demo — Morrow & Pine Air is fictional; no services, customers, reviews, or outcomes are claimed."
+    "tagline": "A warm cedar home in a misty pine forest at dusk",
+    "disclosure": "Fictional home service. No bookings or real visits."
   },
   "hero": {
-    "eyebrow": "Home climate, thoughtfully handled",
+    "eyebrow": "Residential climate care",
     "headline": "Quiet rooms, even when the heat stays.",
-    "body": "Cooling repair, seasonal care, and airflow diagnostics for older homes — explained before the work begins.",
+    "body": "Heating, cooling and airflow for older homes.",
     "primaryCta": {
       "id": "request-visit",
       "label": "Plan a comfort visit",
       "href": "#contact"
-    }
+    },
+    "illustration": "landscape"
   },
   "proof": {
     "heading": "What this demo can prove",
-    "summary": "The same synthetic brief and contract produce the same static file bytes. Automated browser checks may reject a defect; they cannot approve taste or claim an outcome.",
+    "summary": "The same brief produces the same static files. These checks cover the build only. The business and its services are fictional.",
     "items": [
       {
         "id": "authority",
@@ -44,22 +45,22 @@
         "id": "browser-floor",
         "label": "Browser gates",
         "value": "Reject only",
-        "note": "A green machine floor means no configured reject fired. It is not taste approval, certification, or production evidence."
+        "note": "Automated checks can flag a defect. They do not establish performance in a real home."
       },
       {
         "id": "human-gate",
         "label": "Human taste",
         "value": "Pending",
-        "note": "Zaid remains the final visual gate for the exact published artifact."
+        "note": "Visual approval remains with the author."
       }
     ]
   },
   "chapters": [
     {
       "id": "listen",
-      "kicker": "The first visit",
-      "heading": "Start with the room that never settles.",
-      "body": "Walk the space, trace the return path, and compare what the thermostat says with what the room is actually doing.",
+      "kicker": "Choose the room",
+      "heading": "Read the room.",
+      "body": "Select a point in this sample home to see what a room check can uncover.",
       "facts": [
         {
           "id": "walkthrough",
@@ -72,17 +73,13 @@
           "value": "Findings and next steps explained in plain language"
         }
       ],
-      "asset": {
-        "src": "assets/airflow-study.svg",
-        "alt": "Locally redrawn cutaway study of airflow through a fictional home",
-        "caption": "Original vector study — no client or third-party media"
-      }
+      "asset": null
     },
     {
       "id": "diagnose",
-      "kicker": "A measured plan",
-      "heading": "Fix the cause before replacing the symptom.",
-      "body": "The demo journey separates observation, diagnosis, and options so a homeowner can see where the recommendation came from.",
+      "kicker": "Check the vents",
+      "heading": "Where does the cool air go?",
+      "body": "A warm bedroom could point to a blocked return, a leaky duct or an undersized unit. Start with airflow before considering a replacement.",
       "facts": [
         {
           "id": "observe",
@@ -95,51 +92,55 @@
           "value": "A small set of choices with scope visible before selection"
         }
       ],
-      "asset": null
+      "asset": {
+        "src": "assets/airflow-study.svg",
+        "alt": "Locally redrawn cutaway study of airflow through a fictional home",
+        "caption": "Supply air, return path and measurement points"
+      }
     },
     {
       "id": "record",
-      "kicker": "The service note",
-      "heading": "Leave the house with a record, not a mystery.",
-      "body": "A concise handoff keeps the completed work, open questions, and useful watch points together after the visit.",
+      "kicker": "Compare room temperatures",
+      "heading": "The difference between rooms.",
+      "body": "A single thermostat can miss a warm corner. Compare three room readings against the same target.",
       "facts": [
         {
           "id": "changed",
-          "label": "What changed",
-          "value": "The completed task, written without inflated outcome language"
+          "label": "Target",
+          "value": "72°F across the house"
         },
         {
           "id": "watch",
-          "label": "What to watch",
-          "value": "Simple observations that can inform a later conversation"
+          "label": "Source",
+          "value": "Illustrative readings from a fictional visit"
         }
       ],
       "asset": null
     },
     {
       "id": "proof",
-      "kicker": "Under the surface",
-      "heading": "A calm page with a strict machine floor.",
-      "body": "Server-visible content carries the core task. Finite motion adds rhythm; reduced motion keeps the settled geometry and the same information.",
+      "kicker": "Review seasonal care",
+      "heading": "Before the first hot day.",
+      "body": "Clear leaves from around the outdoor unit and check the filter. Note any new rattles or rooms that take longer to cool.",
       "facts": [
         {
           "id": "core",
-          "label": "Core path",
-          "value": "Native heading and anchor remain usable without JavaScript"
+          "label": "Indoors",
+          "value": "Look for blocked vents and dusty filters"
         },
         {
           "id": "motion",
-          "label": "Motion policy",
-          "value": "Finite transform and opacity only; no ambient loop"
+          "label": "Outdoors",
+          "value": "Keep the area around the condenser clear"
         }
       ],
       "asset": null
     }
   ],
   "finale": {
-    "kicker": "A quieter next step",
-    "heading": "Bring the room that bothers you most.",
-    "body": "This anchor demonstrates the customer path without submitting a form, contacting a business, or claiming an external result.",
+    "kicker": "Visit checklist",
+    "heading": "Which room gets warm first?",
+    "body": "Note the room, time of day and thermostat reading. Check off each item as you prepare. This fictional planner takes no bookings.",
     "primaryCta": {
       "id": "request-visit",
       "label": "Plan a comfort visit",

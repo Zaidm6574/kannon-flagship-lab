@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "kind": "synthetic-service-brief",
+  "slug": "harbor-line-press",
+  "metadata": {
+    "fixtureId": "harbor-line-press",
+    "synthetic": true,
+    "redistributable": true,
+    "label": "Synthetic demo",
+    "notice": "Fictional print studio. No orders or sales."
+  },
+  "identity": {
+    "name": "Harbor Line Press",
+    "tagline": "A stack of ivory prints with a black breaking wave and a vermilion sun",
+    "disclosure": "Fictional print studio. No orders or sales."
+  },
+  "hero": {
+    "eyebrow": "Coastal series   /   Print 001",
+    "headline": "High Tide",
+    "body": "A two-ink relief print on deckled cotton paper.",
+    "primaryCta": {
+      "id": "read-the-ledger",
+      "label": "Pull a print",
+      "href": "#different-subject"
+    },
+    "illustration": "maritime"
+  },
+  "proof": {
+    "heading": "About this specimen",
+    "summary": "This fictional studio uses the same renderer as the home service example. Its brief specifies a different illustration, palette and five chapters.",
+    "items": [
+      {
+        "id": "interface-reuse",
+        "label": "Renderer",
+        "value": "Shared",
+        "note": "Both examples use the same rendering function."
+      },
+      {
+        "id": "no-hardcoded-subject",
+        "label": "Art direction",
+        "value": "Maritime",
+        "note": "The brief selects a wave print on vermilion and uncoated ivory stock."
+      },
+      {
+        "id": "scene-arithmetic",
+        "label": "Composition",
+        "value": "Eight scenes",
+        "note": "Five chapters follow the opening and evidence sections, with a closing link."
+      },
+      {
+        "id": "same-reject-only-gate",
+        "label": "Review",
+        "value": "Pending",
+        "note": "The automated checks can flag defects. Design approval remains open."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "different-subject",
+      "kicker": "01 / The press",
+      "heading": "Pull the proof.",
+      "body": "Slide the red plate until the sun fits the curl of the wave. Lift the black plate to see the first impression on its own.",
+      "facts": [
+        {
+          "id": "subject-trade",
+          "label": "Format",
+          "value": "24 × 16 in. landscape"
+        },
+        {
+          "id": "shared-code",
+          "label": "Image",
+          "value": "High Tide, coastal series"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "composition-shift",
+      "kicker": "02 / The block",
+      "heading": "Each line is a cut.",
+      "body": "A narrow gouge draws out the spray. The ridges left behind pick up a film of black ink from the roller.",
+      "facts": [
+        {
+          "id": "scene-count",
+          "label": "Relief",
+          "value": "Hand-carved linoleum"
+        },
+        {
+          "id": "pattern-cycle",
+          "label": "Line work",
+          "value": "Gouge marks follow the current"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "palette-shift",
+      "kicker": "03 / The inks",
+      "heading": "Sun first, sea second.",
+      "body": "Vermilion goes down first. Once it dries, the sheet returns to the press for the dark contours of the water.",
+      "facts": [
+        {
+          "id": "palette-source",
+          "label": "Pass one",
+          "value": "A warm circle of vermilion"
+        },
+        {
+          "id": "contrast-floor",
+          "label": "Pass two",
+          "value": "Carbon black line work"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "consumer-path",
+      "kicker": "04 / The stock",
+      "heading": "A deckled edge.",
+      "body": "Warm ivory paper softens the whitecaps. The long fibres hold the impression of the block even after the ink has dried.",
+      "facts": [
+        {
+          "id": "clean-copy",
+          "label": "Stock",
+          "value": "Cotton rag, warm white"
+        },
+        {
+          "id": "no-install",
+          "label": "Weight",
+          "value": "300 gsm, uncoated"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "unproven-adoption",
+      "kicker": "05 / The proof",
+      "heading": "Look closer.",
+      "body": "Follow the broken edges of the foam. In the darkest patches, flecks of warm paper still show through the ink.",
+      "facts": [
+        {
+          "id": "adoption-status",
+          "label": "Registration",
+          "value": "Two passes, one set of guides"
+        },
+        {
+          "id": "evidence-needed",
+          "label": "Finish",
+          "value": "Untrimmed cotton edge"
+        }
+      ],
+      "asset": null
+    }
+  ],
+  "finale": {
+    "kicker": "Harbor Line Press",
+    "heading": "Another pull?",
+    "body": "Go back to the press and try a different registration. This fictional edition is for viewing only.",
+    "primaryCta": {
+      "id": "read-the-ledger",
+      "label": "Pull a print",
+      "href": "#different-subject"
+    }
+  },
+  "palette": {
+    "ground": "#F6F0DF",
+    "paper": "#FFF9EE",
+    "ink": "#161410",
+    "muted": "#514C42",
+    "accent": "#E73A1A",
+    "accentInk": "#110E08"
+  }
+}

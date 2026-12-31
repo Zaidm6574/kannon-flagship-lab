@@ -6,167 +6,168 @@
     "fixtureId": "harbor-line-press",
     "synthetic": true,
     "redistributable": true,
-    "label": "SYNTHETIC CONSUMER EXAMPLE",
-    "notice": "Harbor Line Press is a fictional public demonstration. It has no customers, print orders, storefront, or measured business outcomes."
+    "label": "Synthetic demo",
+    "notice": "Fictional print studio. No orders or sales."
   },
   "identity": {
     "name": "Harbor Line Press",
-    "tagline": "A synthetic letterpress studio specimen.",
-    "disclosure": "Harbor Line Press is a fictional public demonstration. It has no customers, print orders, storefront, or measured business outcomes."
+    "tagline": "A stack of ivory prints with a black breaking wave and a vermilion sun",
+    "disclosure": "Fictional print studio. No orders or sales."
   },
   "hero": {
-    "eyebrow": "Fictional letterpress studio / second consumer example",
-    "headline": "Ink, pressed on purpose.",
-    "body": "This second synthetic page renders a different trade, composition, and palette through the same public interface, without representing a studio, an order, or a client.",
+    "eyebrow": "Coastal series   /   Print 001",
+    "headline": "High Tide",
+    "body": "A two-ink relief print on deckled cotton paper.",
     "primaryCta": {
       "id": "read-the-ledger",
-      "label": "Read the synthetic ledger",
-      "href": "#machine-proof"
-    }
+      "label": "Pull a print",
+      "href": "#different-subject"
+    },
+    "illustration": "maritime"
   },
   "proof": {
-    "heading": "What a second example can prove.",
-    "summary": "Changing the brief changes the subject-specific copy, color, and scene count, while the contract, the digest bindings, and the reject-only authority stay exactly where they were.",
+    "heading": "About this specimen",
+    "summary": "This fictional studio uses the same renderer as the home service example. Its brief specifies a different illustration, palette and five chapters.",
     "items": [
       {
         "id": "interface-reuse",
-        "label": "Interface reuse",
-        "value": "One imported function",
-        "note": "This example calls the same renderRetrievedFlagship({ brief, contract, retrieval }) pipeline the first example calls, with no subject-specific runtime code."
+        "label": "Renderer",
+        "value": "Shared",
+        "note": "Both examples use the same rendering function."
       },
       {
         "id": "no-hardcoded-subject",
-        "label": "No hardcoded subject",
-        "value": "No shared display copy",
-        "note": "No heading, sentence, identifier, or color from the first fixture reaches this page; the renderer holds no subject-specific branch."
+        "label": "Art direction",
+        "value": "Maritime",
+        "note": "The brief selects a wave print on vermilion and uncoated ivory stock."
       },
       {
         "id": "scene-arithmetic",
-        "label": "Scene arithmetic",
-        "value": "Eight ordered scenes",
-        "note": "Five chapters plus the ground, ledger, and closing scenes exercise the upper bound of the closed composition grammar."
+        "label": "Composition",
+        "value": "Eight scenes",
+        "note": "Five chapters follow the opening and evidence sections, with a closing link."
       },
       {
         "id": "same-reject-only-gate",
-        "label": "Same reject-only gate",
-        "value": "Machine floor, human pending",
-        "note": "The shared quality gate can block this example. It cannot approve its taste, claim a user, or authorize a release."
+        "label": "Review",
+        "value": "Pending",
+        "note": "The automated checks can flag defects. Design approval remains open."
       }
     ]
   },
   "chapters": [
     {
       "id": "different-subject",
-      "kicker": "01 / Different subject",
-      "heading": "A second trade, not a re-skin.",
-      "body": "The first example describes a fictional home-comfort service. This one describes a fictional letterpress studio: different industry, different vocabulary, different proof items, different closing action wording. The renderer never learned either subject.",
+      "kicker": "01 / The press",
+      "heading": "Pull the proof.",
+      "body": "Slide the red plate until the sun fits the curl of the wave. Lift the black plate to see the first impression on its own.",
       "facts": [
         {
           "id": "subject-trade",
-          "label": "Subject trade",
-          "value": "Fictional letterpress and small-run print studio; no shop, order, or customer is represented."
+          "label": "Format",
+          "value": "24 × 16 in. landscape"
         },
         {
           "id": "shared-code",
-          "label": "Shared code",
-          "value": "Both examples import the identical runtime module and the identical contract values."
+          "label": "Image",
+          "value": "High Tide, coastal series"
         }
       ],
       "asset": null
     },
     {
       "id": "composition-shift",
-      "kicker": "02 / Composition shift",
-      "heading": "Five chapters change the rhythm.",
-      "body": "The first example carries four chapters and renders seven ordered scenes. This one carries five and renders eight, the maximum the grammar allows. Chapter patterns cycle through folio, split, index, and panorama in one document order.",
+      "kicker": "02 / The block",
+      "heading": "Each line is a cut.",
+      "body": "A narrow gouge draws out the spray. The ridges left behind pick up a film of black ink from the roller.",
       "facts": [
         {
           "id": "scene-count",
-          "label": "Scene count",
-          "value": "Eight scenes here against seven in the first example, from the same bounded contract."
+          "label": "Relief",
+          "value": "Hand-carved linoleum"
         },
         {
           "id": "pattern-cycle",
-          "label": "Pattern cycle",
-          "value": "A fifth chapter wraps the four-pattern cycle back to folio without breaking reading order."
+          "label": "Line work",
+          "value": "Gouge marks follow the current"
         }
       ],
       "asset": null
     },
     {
       "id": "palette-shift",
-      "kicker": "03 / Palette shift",
-      "heading": "Deep ground, cool ink.",
-      "body": "The first example is a warm, pale composition with a rust action color. This one is a deep, cool one with a green action color. Every color in the produced stylesheet comes from this brief, and each contracted text pairing is measured against the contrast floor before the gate will pass.",
+      "kicker": "03 / The inks",
+      "heading": "Sun first, sea second.",
+      "body": "Vermilion goes down first. Once it dries, the sheet returns to the press for the dark contours of the water.",
       "facts": [
         {
           "id": "palette-source",
-          "label": "Palette source",
-          "value": "Six brief tokens produce every hexadecimal color in the emitted stylesheet, with no extras."
+          "label": "Pass one",
+          "value": "A warm circle of vermilion"
         },
         {
           "id": "contrast-floor",
-          "label": "Contrast floor",
-          "value": "Body, muted, paper, and action pairings are each measured against the contracted minimum ratio."
+          "label": "Pass two",
+          "value": "Carbon black line work"
         }
       ],
       "asset": null
     },
     {
       "id": "consumer-path",
-      "kicker": "04 / Consumer path",
-      "heading": "A stranger can build this from a copy.",
-      "body": "The consumer smoke copies the documented files into a scratch directory, drops the surrounding environment, and builds both examples there with no install step, no private neighbor directory, and no cached credential. Static checks reject executable external-network paths; they are not packet-level observation.",
+      "kicker": "04 / The stock",
+      "heading": "A deckled edge.",
+      "body": "Warm ivory paper softens the whitecaps. The long fibres hold the impression of the block even after the ink has dried.",
       "facts": [
         {
           "id": "clean-copy",
-          "label": "Clean copy",
-          "value": "The build runs against a fresh copy of documented files only, never against the working tree it came from."
+          "label": "Stock",
+          "value": "Cotton rag, warm white"
         },
         {
           "id": "no-install",
-          "label": "No install step",
-          "value": "There are no runtime dependencies, so the copied tree builds with a supported Node release alone."
+          "label": "Weight",
+          "value": "300 gsm, uncoated"
         }
       ],
       "asset": null
     },
     {
       "id": "unproven-adoption",
-      "kicker": "05 / Unproven adoption",
-      "heading": "Two examples are not a user.",
-      "body": "A second example proves the runtime generalizes across briefs. It proves nothing about anyone choosing to use this. External adoption is recorded as pending, and the evidence that would change that is written down rather than implied.",
+      "kicker": "05 / The proof",
+      "heading": "Look closer.",
+      "body": "Follow the broken edges of the foam. In the darkest patches, flecks of warm paper still show through the ink.",
       "facts": [
         {
           "id": "adoption-status",
-          "label": "Adoption status",
-          "value": "Pending. No external person, team, package registry, or site is claimed by this repository."
+          "label": "Registration",
+          "value": "Two passes, one set of guides"
         },
         {
           "id": "evidence-needed",
-          "label": "Evidence needed",
-          "value": "An independent reproduction, filed by someone else, with their own command output attached."
+          "label": "Finish",
+          "value": "Untrimmed cotton edge"
         }
       ],
       "asset": null
     }
   ],
   "finale": {
-    "kicker": "Second example complete / adoption pending",
-    "heading": "Copy it, change it, re-run the gate.",
-    "body": "The fastest way to test this claim is to write a third brief and watch the gate either accept your bytes or name the exact term you broke. This fictional studio takes no orders and collects nothing.",
+    "kicker": "Harbor Line Press",
+    "heading": "Another pull?",
+    "body": "Go back to the press and try a different registration. This fictional edition is for viewing only.",
     "primaryCta": {
       "id": "read-the-ledger",
-      "label": "Read the synthetic ledger",
-      "href": "#machine-proof"
+      "label": "Pull a print",
+      "href": "#different-subject"
     }
   },
   "palette": {
-    "ground": "#101b1d",
-    "paper": "#18272b",
-    "ink": "#e8f1ec",
-    "muted": "#9db4ad",
-    "accent": "#6fd0bd",
-    "accentInk": "#0b1a18"
+    "ground": "#F6F0DF",
+    "paper": "#FFF9EE",
+    "ink": "#161410",
+    "muted": "#514C42",
+    "accent": "#E73A1A",
+    "accentInk": "#110E08"
   }
 }

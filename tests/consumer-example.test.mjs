@@ -131,10 +131,10 @@ test('the example build writes only where it is told, repeats byte for byte, and
   const secondRun = await buildExample({ outDir: path.join(parent, 'run-b') });
   assert.equal(firstRun.mode, 'written');
   assert.equal(firstRun.exampleId, 'harbor-line-press');
-  assert.equal(firstRun.fileCount, 6);
+  assert.equal(firstRun.fileCount, 9);
   assert.equal(firstRun.inputSha256, secondRun.inputSha256);
 
-  for (const file of ['index.html', 'styles.css', 'runtime.js', 'demo.manifest.json']) {
+  for (const file of ['index.html', 'styles.css', 'runtime.js', 'demo.manifest.json', 'assets/ink.svg', 'assets/edition.svg', 'assets/paper.svg']) {
     assert.equal(
       readFileSync(path.join(parent, 'run-a', file), 'utf8'),
       readFileSync(path.join(parent, 'run-b', file), 'utf8'),

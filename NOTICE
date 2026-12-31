@@ -16,7 +16,10 @@ redistributed here. Their hashes are identifiers, not license grants.
 fictional identity created for this public demo. Neither name represents a
 customer, operating business, endorsement, or commercial relationship.
 
-The demo uses system fonts and locally authored vector artwork. It makes no
+The demo uses system fonts, procedural geometry and local vector artwork.
+The forest home, interiors, wave edition, roller and paper studies are
+AI-generated illustrations made for the two fictional examples. They are
+stored locally as raster images inside SVG files. The demo makes no
 external asset or font request.
 
 The recorded semantic-retrieval fixture was generated locally with

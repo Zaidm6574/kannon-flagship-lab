@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { plateAssets } from "../packages/runtime/illustrations.mjs";
 
 import { createHash } from 'node:crypto';
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
@@ -283,7 +284,7 @@ function outputFiles(bundle, staticAssets) {
 async function describeStaticAssets(brief, assetRoot) {
   const assetPaths = [...new Set(brief.chapters
     .map((chapter) => chapter.asset?.src)
-    .filter(Boolean))].sort();
+    .filter(Boolean).concat(plateAssets(brief.hero.illustration)))].sort();
   const entries = [];
   const files = {};
   for (const assetPath of assetPaths) {

@@ -27,20 +27,74 @@
     "index.html": {
       "mediaType": "text/html",
       "encoding": "utf8",
-      "byteSize": 9773,
-      "sha256": "d446ae525824e57b7d4477fa1e6034f13b987940a961a375efa29543e6a1c14b"
+      "byteSize": 9763,
+      "sha256": "247d74f8f5a05b94c240a139fb9318f7f9e1ed14ff013a30223f9b9e02595c2c"
     },
     "runtime.js": {
       "mediaType": "text/javascript",
       "encoding": "utf8",
-      "byteSize": 796,
-      "sha256": "cbbe139f73f15e76d23dcc8bc44eeb3798d3a98d13d3426ee9b444e84a28240f"
+      "byteSize": 17427,
+      "sha256": "db91aa3ce4af61e8211a9abc6d8b8c129db951b6ff1953f62c8ee2ded4d243f7"
+    },
+    "source/CONTRIBUTING.md.txt": {
+      "mediaType": "text/plain",
+      "encoding": "utf8",
+      "byteSize": 4081,
+      "sha256": "32a0b192647f6c31752c6742ceb09141efbdb7e02925eeff36bf9c05c243728a"
+    },
+    "source/README.md.txt": {
+      "mediaType": "text/plain",
+      "encoding": "utf8",
+      "byteSize": 7161,
+      "sha256": "670edac84caf3d9e4b715e2727be452adfcfa7f8211b56924ed07572e107fcba"
+    },
+    "source/evidence/ADOPTION-BOUNDARY.md.txt": {
+      "mediaType": "text/plain",
+      "encoding": "utf8",
+      "byteSize": 4468,
+      "sha256": "46cb6f41b7baec5e76227f059128cdaa41812739579309774b467f1bf2f35c47"
+    },
+    "source/evidence/demo-brief.json": {
+      "mediaType": "application/json",
+      "encoding": "utf8",
+      "byteSize": 4956,
+      "sha256": "34ff64e65c522e9ce2f6ae2e900398715fbe518d3af30f0b732a88e3303f276e"
+    },
+    "source/examples/README.md.txt": {
+      "mediaType": "text/plain",
+      "encoding": "utf8",
+      "byteSize": 2486,
+      "sha256": "706b2b97d561e1d58700aa80d3f3e364d51382a627491b440c089a476b24ef3a"
+    },
+    "source/examples/harbor-line-press/brief.json": {
+      "mediaType": "application/json",
+      "encoding": "utf8",
+      "byteSize": 5095,
+      "sha256": "5473fb347fe739d0d5be187fd4e98a5bfccb59a221c2f878cfc27d7facd109f8"
+    },
+    "source/examples/harbor-line-press/build.mjs.txt": {
+      "mediaType": "text/plain",
+      "encoding": "utf8",
+      "byteSize": 3234,
+      "sha256": "ac34e890c579d462f0a6500eeb191bd79ce135782aacb23021acdee5d904b048"
+    },
+    "source/examples/harbor-line-press/contract.json": {
+      "mediaType": "application/json",
+      "encoding": "utf8",
+      "byteSize": 1663,
+      "sha256": "90b292d6c1b58625234af13d8dd5f43b19e3d14548571e6a63a28e859a0fae10"
+    },
+    "source/examples/harbor-line-press/retrieval.json": {
+      "mediaType": "application/json",
+      "encoding": "utf8",
+      "byteSize": 81,
+      "sha256": "cb3db10c1f6fd22943f0309bca27c2f0c58940302c06ef88025ea17d35107f23"
     },
     "styles.css": {
       "mediaType": "text/css",
       "encoding": "utf8",
-      "byteSize": 15490,
-      "sha256": "99c3329e4bbdce8d6f0d1ebcfe0429cb4ed296cc510b5fadd922a05ca046fcc1"
+      "byteSize": 17131,
+      "sha256": "b555b6cff00208de6da1d6381bce4ab0c2fb7a1630dedb2d223d8f17ed830222"
     }
   }
 }

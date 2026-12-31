@@ -5,7 +5,7 @@
   "synthetic": true,
   "humanTaste": "pending",
   "rendererId": "kannon-flagship-public-runtime-v1",
-  "inputSha256": "9a6afd503de6d988dd2fa8330b7f3cb0d99febadab763ff02252d88b955e3144",
+  "inputSha256": "e63f2578c8e4da46fa331bde394904f207f849a8b155a4902a8f81f8e0af75eb",
   "directionTrace": {
     "directions": [
       {
@@ -76,6 +76,24 @@
       "byteSize": 2491,
       "sha256": "8849646d2bb49e909f4a9f7fb8df4daa698639f608207d67dcd70e3acc4c1ccd"
     },
+    "assets/dawn.svg": {
+      "mediaType": "image/svg+xml",
+      "encoding": "utf8",
+      "byteSize": 967974,
+      "sha256": "0d8bd49f11045c52aafcef4772292d256c2720057f48a11f9268497f1090d86f"
+    },
+    "assets/house.svg": {
+      "mediaType": "image/svg+xml",
+      "encoding": "utf8",
+      "byteSize": 558486,
+      "sha256": "95fc4dedcbb9762761b5ca587d7d16528cbf2fb586dd479c78daa9ddbdd4d33a"
+    },
+    "assets/room.svg": {
+      "mediaType": "image/svg+xml",
+      "encoding": "utf8",
+      "byteSize": 678002,
+      "sha256": "a2bdfaa866bc30339e81446acf50e7ca758b8402e89598c707eb0c1da1ee041d"
+    },
     "favicon.svg": {
       "mediaType": "image/svg+xml",
       "encoding": "utf8",
@@ -85,20 +103,20 @@
     "index.html": {
       "mediaType": "text/html",
       "encoding": "utf8",
-      "byteSize": 10860,
-      "sha256": "e827bd8a082c97673ca89d29a82c05bf3e7402277b0bc137190d59331e61d5ba"
+      "byteSize": 33645,
+      "sha256": "8048483349aa9703e3fa8cecf063a3f1b191f203f04cc42df7dfdbb4b9bc3db9"
     },
     "runtime.js": {
       "mediaType": "text/javascript",
       "encoding": "utf8",
-      "byteSize": 3797,
-      "sha256": "f42889b4e39d2c34e2e935ccb37a4c1940b0ab25ac5f8afae14a81ae285e3075"
+      "byteSize": 6805,
+      "sha256": "2b3627dde04f1a84ecb8138d05c28d2e22d687a2aa1ab1298ae3b9518a268cce"
     },
     "styles.css": {
       "mediaType": "text/css",
       "encoding": "utf8",
-      "byteSize": 16302,
-      "sha256": "c3493f25fb9952b8d24fee54d42bb25bc4c7df535eec1c32858ee86f95db038e"
+      "byteSize": 32106,
+      "sha256": "a165d7c060a824d268eae17a72f02b8c2cf9a5e9f0f4417bb8b4afcce072ba2c"
     }
   }
 }

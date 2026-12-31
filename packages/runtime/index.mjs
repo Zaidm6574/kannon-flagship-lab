@@ -1,3 +1,4 @@
+import { illustration, controls, mark, feature } from './illustrations.mjs';
 import {
   canonicalJson,
   deepFreeze,
@@ -284,7 +285,9 @@ function validateBrief(brief, contract, errors) {
 
   if (exactKeys(brief.hero, [
     'eyebrow', 'headline', 'body', 'primaryCta',
+    ...(Object.hasOwn(brief.hero ?? {}, 'illustration') ? ['illustration'] : []),
   ], 'brief.hero', errors)) {
+    if (brief.hero.illustration !== undefined && !['maritime','landscape'].includes(brief.hero.illustration)) errors.push('Unknown illustration');
     text(brief.hero.eyebrow, 'brief.hero.eyebrow', errors, { max: 100 });
     text(brief.hero.headline, 'brief.hero.headline', errors, { max: 120 });
     text(brief.hero.body, 'brief.hero.body', errors, { max: 320 });
@@ -419,10 +422,10 @@ function factMarkup(fact, { ledger = false } = {}) {
 
 function assetMarkup(asset, basePath) {
   if (asset === null) return '';
-  return `<figure class="fl-asset"><img src="${escapeHtml(`${basePath}${asset.src}`)}" alt="${escapeHtml(asset.alt)}" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>${escapeHtml(asset.caption)}</figcaption></figure>`;
+  return `<figure class="fl-asset"><img src="${escapeHtml(`${basePath}${asset.src}`)}" alt="${escapeHtml(asset.alt)}" width="960" height="1200" loading="lazy" decoding="async"><figcaption>${escapeHtml(asset.caption)}</figcaption></figure>`;
 }
 
-function chapterMarkup(chapter, index, state, order, total, contract) {
+function chapterMarkup(chapter, index, state, order, total, contract, plate) {
   const pattern = contract.grammar.chapterPatterns[index % contract.grammar.chapterPatterns.length];
   const ledger = index === 0;
   const ledgerAttributes = ledger
@@ -430,16 +433,18 @@ function chapterMarkup(chapter, index, state, order, total, contract) {
     : '';
   const asset = assetMarkup(chapter.asset, contract.basePath);
   const assetLine = asset ? `\n      ${asset}` : '';
-  return `<section class="fl-scene" data-fl-scene="${escapeHtml(chapter.id)}" data-fl-scene-order="${order}" data-fl-scene-total="${total}" data-fl-pattern="${pattern}" data-fl-reveal data-fl-reveal-state="seen"${ledgerAttributes}>
+  return `<section id="${escapeHtml(chapter.id)}" class="fl-scene" data-take="${index+1}" data-fl-scene="${escapeHtml(chapter.id)}" data-fl-scene-order="${order}" data-fl-scene-total="${total}" data-fl-pattern="${pattern}" data-fl-reveal data-fl-reveal-state="seen"${ledgerAttributes}>
   <div class="fl-grid">
     <div class="fl-chapter-copy">
       <p class="fl-kicker">${escapeHtml(chapter.kicker)}</p>
       <h2 class="fl-heading">${escapeHtml(chapter.heading)}</h2>
       <p class="fl-body">${escapeHtml(chapter.body)}</p>
+      <details class="annotation"><summary>${asset ? 'Airflow diagram' : plate==='maritime' ? 'Print specifications' : 'Visit notes'}</summary>
+${assetLine}
+        <dl class="fl-facts">${chapter.facts.map((fact) => factMarkup(fact, { ledger })).join('')}</dl>
+      </details>
     </div>
-    <div class="fl-chapter-support">${assetLine}
-      <dl class="fl-facts">${chapter.facts.map((fact) => factMarkup(fact, { ledger })).join('')}</dl>
-    </div>
+    <div class="fl-chapter-support">${feature(plate,index)}</div>
     ${continuityMarkup(state, chapter.id)}
   </div>
 </section>`;
@@ -501,6 +506,7 @@ function renderOnce(brief, contract, directionTrace = null) {
     index + 3,
     totalScenes,
     contract,
+    brief.hero.illustration,
   )).join('\n');
   const cta = brief.hero.primaryCta;
   const directionIds = boundDirectionTrace?.directions.map((direction) => direction.documentId) ?? [];
@@ -510,23 +516,30 @@ function renderOnce(brief, contract, directionTrace = null) {
   const directionSummary = boundDirectionTrace === null
     ? ''
     : `<p class="fl-body" data-fl-direction-summary="true"><strong>Retrieved and bound direction trace:</strong> ${directionIds.map(escapeHtml).join(' · ')}</p>`;
+  const plate = brief.hero.illustration;
+  const chapterLink = (index, label) => `<a href="#${escapeHtml(brief.chapters[index].id)}">${label}</a>`;
+  const navigation = plate==='maritime'
+    ? chapterLink(0,'The press')+chapterLink(1,'Process')+chapterLink(brief.chapters.length-1,'Proof')
+    : chapterLink(0,'Room study')+chapterLink(1,'Airflow')+chapterLink(2,'Readings');
   const html = `<!doctype html>
 <html lang="en" data-fl-renderer="${FLAGSHIP_RENDERER_ID}" data-fl-quality="flagship" data-fl-synthetic-fixture="true" data-fl-human-taste="pending"${directionAttributes}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="${escapeHtml(brief.identity.disclosure)}">
-  <title>${escapeHtml(brief.identity.name)} — Synthetic flagship specimen</title>
+  <title>${escapeHtml(brief.identity.name)} — ${escapeHtml(brief.hero.headline)}</title>
   <link rel="icon" href="${contract.basePath}favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${contract.basePath}styles.css">
   <script defer data-fl-motion-runtime="${FLAGSHIP_PUBLIC_MOTION_ID}" src="${contract.basePath}runtime.js"></script>
 </head>
-<body>
+<body data-plate="${brief.hero.illustration ?? 'plain'}">
   <a class="fl-skip" href="#main-content">Skip to content</a>
-  <aside class="fl-disclosure" role="note" aria-label="Synthetic fixture notice" data-fl-synthetic-disclosure="true"><strong>${escapeHtml(brief.metadata.label)}</strong><span>${escapeHtml(brief.identity.disclosure)}</span></aside>
+  <aside class="fl-disclosure" role="note" aria-label="Synthetic fixture notice" data-fl-synthetic-disclosure="true"><strong>${escapeHtml(brief.metadata.label)}</strong> · ${escapeHtml(brief.identity.disclosure)}</aside>
   <header class="fl-hud">
-    <a class="fl-brand" href="#main-content">${escapeHtml(brief.identity.name)}</a>
+    <a class="fl-brand" href="#main-content">${mark(plate)}${escapeHtml(brief.identity.name)}</a>
+    <nav aria-label="Explore">${navigation}</nav>
     <a class="fl-cta" data-fl-primary-action="true" href="${escapeHtml(cta.href)}">${escapeHtml(cta.label)}</a>
+    <a class="fl-index" href="#machine-proof">Build notes</a>
   </header>
   <main id="main-content">
     <section class="fl-scene fl-hero" data-fl-scene="ground" data-fl-scene-order="1" data-fl-scene-total="${totalScenes}" data-fl-pattern="ground" data-fl-reveal data-fl-reveal-state="seen">
@@ -538,38 +551,41 @@ function renderOnce(brief, contract, directionTrace = null) {
           <div class="fl-hero-actions"><a class="fl-cta" data-fl-primary-action="true" href="${escapeHtml(cta.href)}">${escapeHtml(cta.label)}</a><span class="fl-action-rule" aria-hidden="true"></span></div>
         </div>
         <div class="fl-material-stage" role="img" aria-label="${escapeHtml(brief.identity.tagline)}">
-          <div class="fl-material-ledger" aria-hidden="true"><span></span><span></span><span></span></div>
-          <p class="fl-stage-note">${escapeHtml(brief.identity.tagline)}</p>
+          ${illustration(brief.hero.illustration) || escapeHtml(brief.identity.tagline)}
         </div>
+        ${controls(plate, escapeHtml(brief.chapters[0].id), escapeHtml(brief.chapters.at(-1).id))}
         ${continuityMarkup(stateFor(0), 'ground')}
       </div>
     </section>
     <section id="machine-proof" class="fl-scene fl-proof-scene" data-fl-scene="machine-proof" data-fl-scene-order="2" data-fl-scene-total="${totalScenes}" data-fl-pattern="tone" data-fl-reveal data-fl-reveal-state="seen">
       <div class="fl-grid">
         <div class="fl-proof-copy">
-          <p class="fl-kicker">Machine floor / human pending</p>
+          <a class="fl-kicker" href="#main-content">Close build notes ↑</a>
           <h2 class="fl-heading">${escapeHtml(brief.proof.heading)}</h2>
           <p class="fl-body">${escapeHtml(brief.proof.summary)}</p>
           ${directionSummary}
         </div>
-        <details class="fl-proof" open><summary>Inspect the bounded proof ledger</summary><ol class="fl-proof-list">${proofItems}</ol></details>
+        <details class="fl-proof" open><summary>Inspect build checks</summary><ol class="fl-proof-list">${proofItems}</ol></details>
         ${continuityMarkup(stateFor(1), 'machine-proof')}
       </div>
     </section>
     ${chapterSections}
     <section id="contact" class="fl-scene fl-finale" data-fl-scene="contact" data-fl-scene-order="${totalScenes}" data-fl-scene-total="${totalScenes}" data-fl-pattern="closing" data-fl-motion-role="finale-readiness" data-fl-reveal data-fl-reveal-state="seen">
       <div class="fl-grid">
+${plate==='maritime'?'<div class="end-print" aria-hidden="true">✳</div>':''}
         <div class="fl-finale-copy">
           <p class="fl-kicker">${escapeHtml(brief.finale.kicker)}</p>
           <h2 class="fl-heading">${escapeHtml(brief.finale.heading)}</h2>
           <p class="fl-body">${escapeHtml(brief.finale.body)}</p>
         </div>
-        <a class="fl-cta" data-fl-primary-action="true" href="${escapeHtml(brief.finale.primaryCta.href)}">${escapeHtml(brief.finale.primaryCta.label)}</a>
+        ${brief.finale.primaryCta.href === '#contact'
+          ? `<fieldset class="fl-checklist"><legend>${escapeHtml(cta.label)}</legend>${brief.chapters.map(chapter=>`<label><input type="checkbox"> ${escapeHtml(chapter.kicker)}</label>`).join('')}</fieldset>`
+          : `<a class="fl-cta" data-fl-primary-action="true" href="${escapeHtml(cta.href)}">${escapeHtml(cta.label)}</a>`}
         ${continuityMarkup(stateFor(totalScenes - 1), 'contact')}
       </div>
     </section>
   </main>
-  <footer class="fl-footer">${escapeHtml(brief.metadata.label)} · ${escapeHtml(brief.metadata.notice)}</footer>
+  <footer class="fl-footer"><a href="#main-content">Back to top ↑</a> ${escapeHtml(brief.metadata.label)} · ${escapeHtml(brief.metadata.notice)}</footer>
 </body>
 </html>
 `;

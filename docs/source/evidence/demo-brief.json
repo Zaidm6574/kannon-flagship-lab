@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "kind": "synthetic-service-brief",
+  "slug": "morrow-pine-air",
+  "metadata": {
+    "fixtureId": "morrow-pine-air",
+    "synthetic": true,
+    "redistributable": true,
+    "label": "Synthetic demo",
+    "notice": "Fictional home service. No bookings or real visits."
+  },
+  "identity": {
+    "name": "Morrow & Pine Air",
+    "tagline": "A warm cedar home in a misty pine forest at dusk",
+    "disclosure": "Fictional home service. No bookings or real visits."
+  },
+  "hero": {
+    "eyebrow": "Residential climate care",
+    "headline": "Quiet rooms, even when the heat stays.",
+    "body": "Heating, cooling and airflow for older homes.",
+    "primaryCta": {
+      "id": "request-visit",
+      "label": "Plan a comfort visit",
+      "href": "#contact"
+    },
+    "illustration": "landscape"
+  },
+  "proof": {
+    "heading": "What this demo can prove",
+    "summary": "The same brief produces the same static files. These checks cover the build only. The business and its services are fictional.",
+    "items": [
+      {
+        "id": "authority",
+        "label": "Renderer authority",
+        "value": "Data only",
+        "note": "No filesystem, network, browser, package-manager, or release authority exists inside renderFlagship."
+      },
+      {
+        "id": "determinism",
+        "label": "Rendering",
+        "value": "Deterministic",
+        "note": "Inputs and output files are digest-bound; the demo build renders twice and rejects byte drift."
+      },
+      {
+        "id": "browser-floor",
+        "label": "Browser gates",
+        "value": "Reject only",
+        "note": "Automated checks can flag a defect. They do not establish performance in a real home."
+      },
+      {
+        "id": "human-gate",
+        "label": "Human taste",
+        "value": "Pending",
+        "note": "Visual approval remains with the author."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "listen",
+      "kicker": "Choose the room",
+      "heading": "Read the room.",
+      "body": "Select a point in this sample home to see what a room check can uncover.",
+      "facts": [
+        {
+          "id": "walkthrough",
+          "label": "Walk-through",
+          "value": "Thermostat, supply, return, and room-by-room comfort check"
+        },
+        {
+          "id": "before-work",
+          "label": "Before work",
+          "value": "Findings and next steps explained in plain language"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "diagnose",
+      "kicker": "Check the vents",
+      "heading": "Where does the cool air go?",
+      "body": "A warm bedroom could point to a blocked return, a leaky duct or an undersized unit. Start with airflow before considering a replacement.",
+      "facts": [
+        {
+          "id": "observe",
+          "label": "Observe",
+          "value": "Temperature, airflow, sound, and equipment condition"
+        },
+        {
+          "id": "decide",
+          "label": "Decide",
+          "value": "A small set of choices with scope visible before selection"
+        }
+      ],
+      "asset": {
+        "src": "assets/airflow-study.svg",
+        "alt": "Locally redrawn cutaway study of airflow through a fictional home",
+        "caption": "Supply air, return path and measurement points"
+      }
+    },
+    {
+      "id": "record",
+      "kicker": "Compare room temperatures",
+      "heading": "The difference between rooms.",
+      "body": "A single thermostat can miss a warm corner. Compare three room readings against the same target.",
+      "facts": [
+        {
+          "id": "changed",
+          "label": "Target",
+          "value": "72°F across the house"
+        },
+        {
+          "id": "watch",
+          "label": "Source",
+          "value": "Illustrative readings from a fictional visit"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "proof",
+      "kicker": "Review seasonal care",
+      "heading": "Before the first hot day.",
+      "body": "Clear leaves from around the outdoor unit and check the filter. Note any new rattles or rooms that take longer to cool.",
+      "facts": [
+        {
+          "id": "core",
+          "label": "Indoors",
+          "value": "Look for blocked vents and dusty filters"
+        },
+        {
+          "id": "motion",
+          "label": "Outdoors",
+          "value": "Keep the area around the condenser clear"
+        }
+      ],
+      "asset": null
+    }
+  ],
+  "finale": {
+    "kicker": "Visit checklist",
+    "heading": "Which room gets warm first?",
+    "body": "Note the room, time of day and thermostat reading. Check off each item as you prepare. This fictional planner takes no bookings.",
+    "primaryCta": {
+      "id": "request-visit",
+      "label": "Plan a comfort visit",
+      "href": "#contact"
+    }
+  },
+  "palette": {
+    "ground": "#F0EADF",
+    "paper": "#FFFDF8",
+    "ink": "#171815",
+    "muted": "#5E584F",
+    "accent": "#983A2B",
+    "accentInk": "#FFFDF8"
+  }
+}

@@ -27,6 +27,9 @@ test('the server-visible core survives removal of every script element', () => {
   assert.match(withoutJavaScript, /<h1\b[^>]*>Quiet rooms, even when the heat stays\.<\/h1>/u);
   assert.match(withoutJavaScript, /<a\b[^>]*href="#contact"[^>]*>Plan a comfort visit<\/a>/u);
   assert.match(withoutJavaScript, /id="contact"/u);
+  assert.equal([...withoutJavaScript.matchAll(/name="spot"/gu)].length, 3);
+  assert.equal([...withoutJavaScript.matchAll(/name="room"/gu)].length, 3);
+  assert.match(withoutJavaScript, /class="fl-checklist"/u);
   assert.match(withoutJavaScript, /data-fl-synthetic-disclosure="true"/u);
   assert.match(withoutJavaScript, /<details\b[^>]*open/u);
   assert.ok(stripTags(withoutJavaScript).includes('What this demo can prove'));
@@ -67,7 +70,7 @@ test('the build manifest rehashes every generated file and local redrawn asset',
   assert.match(html, /data-fl-direction-trace="bound"/u);
   assert.deepEqual(
     Object.keys(manifest.files).sort(),
-    ['assets/airflow-study.svg', 'favicon.svg', 'index.html', 'runtime.js', 'styles.css'],
+    ['assets/airflow-study.svg', 'assets/dawn.svg', 'assets/house.svg', 'assets/room.svg', 'favicon.svg', 'index.html', 'runtime.js', 'styles.css'],
   );
   for (const [relative, record] of Object.entries(manifest.files)) {
     const bytes = await readFile(path.join(DOCS, ...relative.split('/')));

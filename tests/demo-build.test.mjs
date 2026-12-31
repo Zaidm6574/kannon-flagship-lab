@@ -42,7 +42,7 @@ test('the checked-in Pages output equals a fresh double render', async () => {
   assert.equal(result.mode, 'checked');
   assert.equal(result.rendererId, contract.rendererId);
   assert.match(result.inputSha256, /^[a-f0-9]{64}$/u);
-  assert.equal(result.fileCount, 7);
+  assert.equal(result.fileCount, 10);
 });
 
 test('the build boundary rejects an unavailable lane-A runtime with an actionable error', async () => {

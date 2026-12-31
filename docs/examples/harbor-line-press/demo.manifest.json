@@ -5,7 +5,7 @@
   "synthetic": true,
   "humanTaste": "pending",
   "rendererId": "kannon-flagship-public-runtime-v1",
-  "inputSha256": "859c8e4b15e148d58bd20bc3c65b37ace6243fccdf7631de6b11d1238d31594c",
+  "inputSha256": "d11267868819b1e9ae8701e26afe09a4f737b3771c4386e1c4ec479ab8b9b755",
   "directionTrace": {
     "directions": [
       {
@@ -70,29 +70,47 @@
   },
   "entrypoint": "index.html",
   "files": {
+    "assets/edition.svg": {
+      "mediaType": "image/svg+xml",
+      "encoding": "utf8",
+      "byteSize": 1098441,
+      "sha256": "d712edc75c3b4ff350899e3e30e0a745c08ca5bdb58d230197c4217b64422401"
+    },
+    "assets/ink.svg": {
+      "mediaType": "image/svg+xml",
+      "encoding": "utf8",
+      "byteSize": 1042905,
+      "sha256": "94faf927b9ccc831d2f18edcd401576fa0479617b5d497f3f4dc83180035d182"
+    },
+    "assets/paper.svg": {
+      "mediaType": "image/svg+xml",
+      "encoding": "utf8",
+      "byteSize": 765666,
+      "sha256": "124f4ca46e6004d9e21dcc1845d6f0d84dd9c1f51a46fab370f58024ec1c4ead"
+    },
     "favicon.svg": {
       "mediaType": "image/svg+xml",
       "encoding": "utf8",
       "byteSize": 271,
-      "sha256": "1d32eedefe41261d09284e9740dcf41184085caa78bca63d057816fafad3c09a"
+      "sha256": "6efb035f39bc369374d4e274ebb68a1e1ba2c66afc1de7f9a8b63c09d99fb8ea"
     },
     "index.html": {
       "mediaType": "text/html",
       "encoding": "utf8",
-      "byteSize": 13316,
-      "sha256": "9b1b4626adc8a7535ba7fecec74ee4269d2834779d6352d4a9e34ba7b566e21d"
+      "byteSize": 14594,
+      "sha256": "abd9af93cd01fa66860bf40e0dd859b50b5dc1f82e2df400d352adf63bdfb77b"
     },
     "runtime.js": {
       "mediaType": "text/javascript",
       "encoding": "utf8",
-      "byteSize": 3797,
-      "sha256": "f42889b4e39d2c34e2e935ccb37a4c1940b0ab25ac5f8afae14a81ae285e3075"
+      "byteSize": 6805,
+      "sha256": "2b3627dde04f1a84ecb8138d05c28d2e22d687a2aa1ab1298ae3b9518a268cce"
     },
     "styles.css": {
       "mediaType": "text/css",
       "encoding": "utf8",
-      "byteSize": 16302,
-      "sha256": "955518211501d6b509b1caf559fb38d05a1812b600696f883c941dd2e69effba"
+      "byteSize": 32106,
+      "sha256": "c67ddc4f439b6194f397a1b8fb76a516fcd7c0f108ab32a40aa6dbfabb3a7ca5"
     }
   }
 }

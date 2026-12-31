@@ -114,7 +114,9 @@ test('the second consumer brief crosses the same retrieval-to-render interface',
   );
   assert.equal(bundle.manifest.directionTrace.query.id, 'q-08');
   assert.match(bundle.files['index.html'], /data-fl-direction-ids="dd-008 dd-001"/u);
-  assert.match(bundle.files['index.html'], /Ink, pressed on purpose\./u);
+  assert.ok(bundle.files['index.html'].includes(brief.hero.headline));
+  assert.match(bundle.files['index.html'], /class="proof-sheet"/u);
+  assert.match(bundle.files['index.html'], /type="range"[^>]*id="offset"/u);
   assert.equal(assertFlagshipQuality({ brief, contract, bundle }).ok, true);
 });
 

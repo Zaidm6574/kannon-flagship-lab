@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { readFileSync } from 'node:fs';
+import { QUERIES_ALL } from '../packages/retrieval/queries.mjs';
 
 import { EXPECTED_TEST_COUNT } from '../scripts/smoke-clean-consumer.mjs';
 import { assertLocalPageReferences, compileShowcase } from '../scripts/build-showcase.mjs';
@@ -22,9 +24,9 @@ function stripTags(value) {
 test('the source-visible page explains Kannon before either fictional subject', () => {
   const withoutScripts = html.replace(/<script\b[\s\S]*?<\/script>/giu, '');
   const text = stripTags(withoutScripts);
-  assert.ok(text.includes('Design direction, with a chain of custody.'));
+  assert.ok(text.includes('Flagship Lab'));
   assert.ok(text.includes('Kannon turns a structured brief into a deterministic static site.'));
-  assert.ok(text.includes('The product is the system—not the HVAC page.'));
+  assert.ok(text.includes('Two briefs, one renderer.'));
   assert.ok(text.indexOf('Kannon turns') < text.indexOf('Morrow & Pine Air'));
   assert.ok(text.indexOf('Kannon turns') < text.indexOf('Harbor Line Press'));
 });
@@ -33,13 +35,23 @@ test('the complete brief-to-verification sequence is visible and ordered without
   const withoutScripts = html.replace(/<script\b[\s\S]*?<\/script>/giu, '');
   const headings = [...withoutScripts.matchAll(/<h3>([^<]+)<\/h3>/gu)].map((match) => match[1]);
   assert.deepEqual(headings.slice(0, 5), ['Brief', 'Retrieve', 'Constrain', 'Render', 'Verify']);
-  for (const fragment of ['brief.json', 'search(brief)', 'eligible → ranked', 'renderFlagship()', 'manifest.sha256']) {
+  for (const fragment of ['brief.json', 'search(brief)', 'eligible → ranked', 'renderFlagship()', 'demo.manifest.json · SHA-256']) {
     assert.ok(stripTags(withoutScripts).includes(fragment), fragment);
   }
 });
 
 test('semantic retrieval is explicitly bounded as retrieval rather than generation', () => {
   const text = stripTags(html);
+  const manifest = JSON.parse(readFileSync(new URL('../docs/examples/morrow-pine-air/demo.manifest.json', import.meta.url), 'utf8'));
+  const trace = manifest.directionTrace;
+  const query = QUERIES_ALL.find(entry => entry.id === trace.query.id);
+  assert.ok(text.includes(query.text));
+  assert.ok(text.includes(trace.query.id));
+  assert.ok(text.includes(`${trace.selection.considered} directions considered`));
+  assert.ok(text.includes(`Motion limited to ${trace.query.filters.maxMotionTier}`));
+  for (const direction of trace.directions) {
+    assert.ok(text.includes(`${direction.documentId} ${direction.citation.quote}`));
+  }
   assert.ok(text.includes('Retrieval is not generation.'));
   assert.ok(text.includes('Ranking may only permute the eligible set.'));
   assert.ok(text.includes('cannot invent a document, change its status, or promote its authority'));
@@ -56,6 +68,10 @@ test('both fictional examples have a preview and a Pages-subpath-safe full-build
 
 test('bounded evidence shown on the page equals builder-derived repository evidence', () => {
   const text = stripTags(html);
+  const { metrics } = JSON.parse(readFileSync(new URL('../evidence/retrieval-lane.json', import.meta.url), 'utf8'));
+  const expected = ['semantic','lexical','hybrid'].map(method =>
+    [metrics[method].recall_at_5.toFixed(3), metrics[method].ndcg_at_5.toFixed(3)]);
+  assert.ok(runtime.includes('const scores=' + JSON.stringify(expected)));
   assert.equal(facts.testCount, EXPECTED_TEST_COUNT);
   for (const value of [facts.testCount, facts.documentCount, facts.queryCount, facts.semanticRecall, facts.semanticNdcg]) {
     assert.ok(text.includes(String(value)), `missing evidence value ${value}`);

@@ -20,7 +20,20 @@ export const SHOWCASE_SOURCE_FILES = Object.freeze({
   'assets/constraint-press.svg': 'assets/constraint-press.svg',
 });
 
+const guideFiles = Object.freeze({
+  "evidence/demo-brief.json": "source/evidence/demo-brief.json",
+  "examples/harbor-line-press/brief.json": "source/examples/harbor-line-press/brief.json",
+  "examples/harbor-line-press/build.mjs": "source/examples/harbor-line-press/build.mjs.txt",
+  "examples/harbor-line-press/retrieval.json": "source/examples/harbor-line-press/retrieval.json",
+  "examples/harbor-line-press/contract.json": "source/examples/harbor-line-press/contract.json",
+  "CONTRIBUTING.md": "source/CONTRIBUTING.md.txt",
+  "README.md": "source/README.md.txt",
+  "examples/README.md": "source/examples/README.md.txt",
+  "evidence/ADOPTION-BOUNDARY.md": "source/evidence/ADOPTION-BOUNDARY.md.txt"
+});
+
 export const SHOWCASE_OUTPUT_FILES = Object.freeze([
+  ...Object.values(guideFiles),
   'assets/constraint-press.svg',
   'favicon.svg',
   'index.html',
@@ -166,6 +179,8 @@ function mediaType(relative) {
   if (relative.endsWith('.css')) return 'text/css';
   if (relative.endsWith('.js')) return 'text/javascript';
   if (relative.endsWith('.svg')) return 'image/svg+xml';
+  if (relative.endsWith('.json')) return 'application/json';
+  if (relative.endsWith('.txt')) return 'text/plain';
   return 'application/octet-stream';
 }
 
@@ -213,6 +228,16 @@ export async function compileShowcase({
     files[outputRelative] = sourceRelative === 'index.template.html'
       ? renderTemplate(sources[sourceRelative], facts)
       : sources[sourceRelative];
+  }
+  const rankings = ['semantic', 'lexical', 'hybrid'].map(method =>
+    ['recall_at_5', 'ndcg_at_5'].map(key => {
+      const score = record.metrics[method]?.[key];
+      if (!Number.isFinite(score) || score < 0 || score > 1) fail('EVIDENCE_INVALID', 'invalid comparison score');
+      return score.toFixed(3);
+    }));
+  files['runtime.js'] = files['runtime.js'].replace('/* ranking scores */ []', JSON.stringify(rankings));
+  for (const [source, output] of Object.entries(guideFiles)) {
+    files[output] = await readUtf8(PROJECT_ROOT, source);
   }
   assertLocalPageReferences(files['index.html'], files['styles.css']);
   files['showcase.manifest.json'] = manifestFor(files, facts);
